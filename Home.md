@@ -9,7 +9,7 @@
 |João Henrique|egewarth@gmail.com|[egewarth](github.com/egewarth)|
 |Eliseu Egewarth|eliseuegewarth@gmail.com|[eliseuegewarth](github.com/eliseuegewarth)|
 |Gabriela Alves da Gama|-|[gag2502](github.com/gag2502)| 
-|Iago Carvalho|-|[IagoCarvalho](github.com/IagoCarvalho)|
+|Iago Carvalho| IagoVC_2012@hotmail.com |[IagoCarvalho](github.com/IagoCarvalho)|
 |Mateus de Morais|mateusmorais@hotmail.com.br|[mateusdemorais](github.com/mateusdemorais)| 
 |Renata|-|[Renatafsouza](github.com/Renatafsouza)|
 |Vinícius Rodrigues|vinifladf@gmail.com|[vinicinolivera](github.com/vinicinolivera)| 
