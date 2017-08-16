@@ -1,7 +1,8 @@
 # E-commerce Wiki!
 
 * **1. [[Home]]**
-* **2. [[Quadro 5W2H]]**
+* **2. [[Visão]]**
+* **3. [[Quadro 5W2H]]**
 
 ## Sprints
 
