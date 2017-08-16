@@ -11,10 +11,6 @@
 * **Scrum Master:** 
 * **Product Owner:** 
 
-## Dívidas técnicas
-
-* [texto]
-
 ## Histórias planejadas (x pontos)
 
 * **[texto] (x):** [texto]
