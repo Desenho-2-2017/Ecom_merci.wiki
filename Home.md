@@ -11,7 +11,7 @@
 |Gabriela Alves da Gama|gabrielaalvesdagama@gmail.com|[gag2502](github.com/gag2502)| 
 |Iago Carvalho| IagoVC_2012@hotmail.com |[IagoCarvalho](github.com/IagoCarvalho)|
 |Mateus de Morais|mateusmorais@hotmail.com.br|[mateusdemorais](github.com/mateusdemorais)| 
-|Renata Francelino|renatarfouza@gmail.com|[Renatafsouza](github.com/Renatafsouza)|
+|Renata Francelino|renatarfsouza@gmail.com|[Renatafsouza](github.com/Renatafsouza)|
 |Vinícius Rodrigues|vinifladf@gmail.com|[vinicinolivera](github.com/vinicinolivera)| 
 
 
