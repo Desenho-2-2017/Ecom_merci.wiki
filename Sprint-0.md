@@ -8,8 +8,8 @@
 
 ### Papéis
 
-* **Scrum Master:** 
-* **Product Owner:** 
+* **Scrum Master:** Renata Francelino
+* **Product Owner:** Mateus de Morais
 
 ## Histórias planejadas (x pontos)
 
