@@ -9,7 +9,7 @@
 ### Papéis
 
 * **Scrum Master:** Renata Francelino  
-* **Product Owner:** Renata Francelino  
+* **Product Owner:** Mateus de Morais
 
 ## Dívidas técnicas
 
