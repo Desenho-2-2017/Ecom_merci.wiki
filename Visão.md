@@ -1,3 +1,13 @@
+## Histórico de Versão
+
+|Data| Versão | Descrição | Autor |
+|--  |   --   |    --     | --    | 
+| 18/08/2017 | 1.0.0     |    --     |   Vinícus  |
+| 18/08/2017 | 1.0.1     |    --     |   Vinícius  |
+| 18/08/2017 | 1.0.2     |    --     |   Iago Carvalho  |
+
+<br></br>
+
 ## Desenvolvimento visão do Ecom_merci
 
 O _e-commerce_ é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, logo um comércio eletrônico. Um exemplo deste tipo de comércio é a compra ou venda de produtos em lojas virtuais. O objetivo do **Ecom_merci** é a criação de uma ferramenta voltada para o mercado virtual que ajudará desenvolvedores/empreendedores a criar de forma mais simplificada seus _WebApps_ em formato de _e-commerce_, onde terá vários módulos implementados de fácil reuso. 
@@ -7,6 +17,15 @@ O _e-commerce_ é uma modalidade de comércio que realiza suas transações fina
 
 * **Que problema isso resolve?**
 
+|Tipo      | Descrição | 
+| --       |    --     |
+| Problema |     --    |  
+| Impacto  |     --    |  
+| Solução  |     --    | 
+
+#### * Diagrama de Fishbones
+add dps
+<br></br>
 
 * **Que características e benefícios serão fornecidos?**
 
