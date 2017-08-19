@@ -25,25 +25,25 @@ Materiais consultados para a realização do documento:
 |REF03| | |
 |REF04| | | | 
 
-##Visão Geral
+## Visão Geral
 
 * Introdução
 * Representação da Arquitetura
 * Metas e Restrições de Arquitetura
 * Visão Lógica
 
-#Representação da Arquitetura
+# Representação da Arquitetura
 
 
 
-#Metas e Restrições de Arquitetura
+# Metas e Restrições de Arquitetura
  
 
-#Visão Lógica
+# Visão Lógica
 
-##Visão Geral 
+## Visão Geral 
 
-#Visão de Implementação
+# Visão de Implementação
 
 
 * **Diagrama de Classes**
