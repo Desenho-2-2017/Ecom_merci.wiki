@@ -15,6 +15,10 @@
 
 * [texto]
 
-## Histórias planejadas (x pontos)
+## Sprint Backlog (x pontos)
 
 * **[texto] (x):** [texto]
+
+## Incremento
+
+## Burndown
