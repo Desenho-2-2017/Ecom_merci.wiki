@@ -11,7 +11,7 @@ A finalidade do Documento de Arquitetura é definir um modelo arquitetural a ser
 
 Este Documento de Arquitetura explica detalhadamente o modelo de arquitetura utilizado no desenvolvimento do software Ecom_merci. A implementação das estórias de usuário do sistema a ser desenvolvido fará uso dessa arquitetura.
 
-##Referências
+## Referências
 
 |**ID**|**Artefato**|**Versão**|**Nome do documento**|
 | :---: | --- | --- | --- |
