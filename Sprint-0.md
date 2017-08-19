@@ -11,6 +11,10 @@
 * **Scrum Master:** Renata Francelino
 * **Product Owner:** Mateus de Morais
 
-## Histórias planejadas (x pontos)
+## Sprint Backlog (x pontos)
 
 * **[texto] (x):** [texto]
+
+## Incremento
+
+## Burndown
