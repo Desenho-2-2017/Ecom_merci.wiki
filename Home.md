@@ -4,7 +4,7 @@
 
 Projeto do curso de Desenho de Software da Universidade de Brasília.
 
-### Membros da Equipe
+### Equipe
 >
 
 |  | Nome                  | E-mail                     | Github              |  
