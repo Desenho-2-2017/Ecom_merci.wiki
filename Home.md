@@ -2,6 +2,8 @@
 
 ![Ecom_merci](http://i.imgur.com/5bOZZv3.jpg)
 
+Projeto do curso de Desenho de Software da Universidade de Brasília.
+
 ### Membros da Equipe
 >
 
