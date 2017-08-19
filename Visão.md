@@ -24,11 +24,20 @@ O _e-commerce_ é uma modalidade de comércio que realiza suas transações fina
 | Solução  |     --    | 
 
 #### * Diagrama de Fishbones
+
 add dps
+
 <br></br>
 
 * **Que características e benefícios serão fornecidos?**
 
+#### Matriz de Features e benefícios (FAB)
+
+| Feature      | Hipótese de benefício | 
+| --       |    --     |
+| --       |     --    |  
+
+<br></br>
 
 * **Para quem serão fornecidas essas características e benefícios?**
 
