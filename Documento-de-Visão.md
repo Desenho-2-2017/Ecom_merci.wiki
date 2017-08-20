@@ -1,10 +1,10 @@
 
 ## Desenvolvimento visão do Ecom_merci
 
-O _e-commerce_ é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, logo um comércio eletrônico. Um exemplo deste tipo de comércio é a compra ou venda de produtos em lojas virtuais. O objetivo do **Ecom_merci** é a criação de uma ferramenta voltada para o mercado virtual que ajudará desenvolvedores/empreendedores a criar de forma mais simplificada seus _WebApps_ em formato de _e-commerce_, onde terá vários módulos implementados de fácil reuso. 
+<p align = "justify" >O _e-commerce_ é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, logo um comércio eletrônico. Um exemplo deste tipo de comércio é a compra ou venda de produtos em lojas virtuais. O objetivo do **Ecom_merci** é a criação de uma ferramenta voltada para o mercado virtual que ajudará desenvolvedores/empreendedores a criar de forma mais simplificada seus _WebApps_ em formato de _e-commerce_, onde terá vários módulos implementados de fácil reuso. 
 
 * **Por que construir este produto, sistema ou aplicação?**
-
+<p align = "justify" >
 
 * **Que problema isso resolve?**
 
@@ -33,16 +33,16 @@ O _e-commerce_ é uma modalidade de comércio que realiza suas transações fina
 <br></br>
 
 * **Para quem serão fornecidas essas características e benefícios?**
-
+<p align = "justify" >
 
 * **Que desempenho, confiabilidade e escalabilidade devem oferecer?**
 
-O sistema deve oferecer bom desempenho, confiabilidade.
+<p align = "justify" >O sistema deve oferecer bom desempenho, confiabilidade.
 
 
 * **Que plataformas, padrões, aplicações e assim por diante, ele vai apoiar?**
 
-O sistema necessita de uma plataforma Web, sendo portável para os navegadores Google Chrome, Firefox e Internet Explorer.
+<p align = "justify" >O sistema necessita de uma plataforma Web, sendo portável para os navegadores Google Chrome, Firefox e Internet Explorer.
 
 
 Para melhor explicar a proposta do nosso Framework foi criado um quadro que diz os 5 W: 
