@@ -23,9 +23,11 @@ O _e-commerce_ é uma modalidade de comércio que realiza suas transações fina
 | Impacto  |     --    |  
 | Solução  |     --    | 
 
-#### * Diagrama de Fishbones
+<br></br>
 
-add dps
+#### Diagrama de Fishbones
+
+![fishbones](http://i.imgur.com/RwDVu0T.png)
 
 <br></br>
 
