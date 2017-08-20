@@ -1,12 +1,3 @@
-## Histórico de Versão
-
-|Data| Versão | Descrição | Autor |
-|--  |   --   |    --     | --    | 
-| 18/08/2017 | 1.0.0     |    --     |   Vinícus  |
-| 18/08/2017 | 1.0.1     |    --     |   Vinícius  |
-| 18/08/2017 | 1.0.2     |    --     |   Iago Carvalho  |
-
-<br></br>
 
 ## Desenvolvimento visão do Ecom_merci
 
