@@ -34,6 +34,15 @@
 
 * **Para quem serão fornecidas essas características e benefícios?**
 <p align = "justify" >
+<br></br>
+
+#### Resumo dos usuários
+
+| Nome      | Descrição | Responsabilidade | Envolvido | 
+| --        |    --     |       --         |    --     | 
+| --        |    --     |       --         |    --     |
+
+<br></br>
 
 * **Que desempenho, confiabilidade e escalabilidade devem oferecer?**
 
