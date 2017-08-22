@@ -43,6 +43,15 @@
 
 * **Que características e benefícios serão fornecidos?**
 
+**Recursos gerais:**
+- Sistema de autenticação
+- Gerenciamento de perfil
+- Gerenciamento de produtos
+- Gerenciamento de compras
+- Pesquisa e filtragem de produtos 
+
+<br></br>
+
 #### Matriz de Features e benefícios (FAB)
 
 | Feature      | Hipótese de benefício | 
