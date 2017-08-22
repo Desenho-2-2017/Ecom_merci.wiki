@@ -56,9 +56,12 @@
 
 #### Matriz de Features e benefícios (FAB)
 
-| Feature      | Hipótese de benefício | 
-| --       |    --     |
-| --       |     --    |  
+|           Feature          | Hipótese de benefício | 
+|           --               |     --                |  
+| Manter Usuários            |    --                 |
+| Manter Produto             |     --                |  
+| Manter Categorias          |     --                | 
+| Manter Carrinho de compras |     --                |   
 
 <br></br>
 
