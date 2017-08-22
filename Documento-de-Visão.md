@@ -1,12 +1,18 @@
 
 ## Desenvolvimento visão do Ecom_merci
 
-<p align = "justify">O e-commerce é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, permitindo que os consumidores possam adquirir diversos produtos ou serviços. O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará desenvolvedores/empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, onde terá vários módulos implementados de fácil reuso.</p>
+<p align = "justify">
+    O e-commerce é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, permitindo que os consumidores possam adquirir diversos produtos ou serviços. O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará desenvolvedores/empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, onde terá vários módulos implementados de fácil reuso.
+</p>
 
 <br></br>
 
 * **Por que construir este produto, sistema ou aplicação?**
-<p align = "justify" ></p>
+<p align = "justify">
+    Um dos principais objetivos da construção do sistema Ecom_merci é oferecer um sistema capaz de se adaptar à diferentes contextos de aplicações Web voltadas para o comércio eletrônico, servindo como base para constução de sistemas que contribuem para a remoção das barreiras de tempo e distância no comércio.  
+</p>
+
+<br></br>
 
 * **Que problema isso resolve?**
 
