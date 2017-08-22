@@ -48,6 +48,8 @@
 
 * **Para quem serão fornecidas essas características e benefícios?**
 <p align = "justify" >
+</p>
+
 <br></br>
 
 #### Resumo dos usuários
@@ -60,31 +62,34 @@
 
 * **Que desempenho, confiabilidade e escalabilidade devem oferecer?**
 
-<p align = "justify" >O sistema deve oferecer bom desempenho, confiabilidade.
-
+<p align = "justify" >
+    O sistema deve oferecer bom desempenho e confiabilidade.
+</p>
+<br></br>
 
 * **Que plataformas, padrões, aplicações e assim por diante, ele vai apoiar?**
 
-<p align = "justify" >O sistema necessita de uma plataforma Web, sendo portável para os navegadores Google Chrome, Firefox e Internet Explorer.
+<p align = "justify">
+    O sistema necessita de uma plataforma Web, sendo portável para os navegadores Google Chrome, Firefox e Internet Explorer.
+</p>
 
+<br></br>
 
-Para melhor explicar a proposta do nosso Framework foi criado um quadro que diz os 5 W: 
+### 5W2H
+
+<p align = "justify">
+    Para melhor explicar a proposta da nossa aplicação e esclarecer possíveis questionamentos foi utilizada a aproximação 5W2H, permitindo registrar um certo fluxo de trabalho de maneira sistemática e organizada, prevenindo contra desentendimentos na comunicação.
+</p>
 
 * **What (o que será feito?)** 
-
 * **Why (por que será feito?)**
-
 * **Where (onde será feito?)**
-
 * **When (quando?)** 
-
 * **Who (por quem será feito?)**
-
 
 E os 2H: 
 
 * **How (como será feito?)**
-
 * **How much (quanto vai custar?)**
 
 Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]] 
