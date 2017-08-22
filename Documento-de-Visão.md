@@ -86,7 +86,7 @@
 * **Que plataformas, padrões, aplicações e assim por diante, ele vai apoiar?**
 
 <p align = "justify">
-    O sistema necessita de uma plataforma Web, sendo portável para os navegadores Google Chrome, Firefox e Internet Explorer.
+    O sistema necessita de uma plataforma Web, sendo portável para os navegadores Google Chrome, Firefox e Microsoft Edge.
 </p>
 
 <br></br>
