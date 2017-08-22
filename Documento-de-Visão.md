@@ -39,6 +39,8 @@
 
 ![fishbones](http://i.imgur.com/RwDVu0T.png)
 
+[Ampliar imagem](https://camo.githubusercontent.com/1b0a170a5fdd342cad7f99187a892bd20da38c0f/687474703a2f2f692e696d6775722e636f6d2f527744567530542e706e67)
+
 <br></br>
 
 * **Que características e benefícios serão fornecidos?**
