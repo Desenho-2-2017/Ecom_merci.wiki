@@ -21,7 +21,7 @@ Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imag
 Para visualizar melhor o subprocesso, acesse a versão ampliada da imagem:
 [Imagem ampliada](https://camo.githubusercontent.com/d47a449d5a7e74d2a1bbbc6506a6b53f507d57ce/687474703a2f2f692e696d6775722e636f6d2f30346e306f6d492e706e67 "Gerenciar Mudança")
 
-Conheça mais sobre o sobre o 
+Conheça mais sobre o 
 [SAFE](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf)
 e o 
 [RUP](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf)!
