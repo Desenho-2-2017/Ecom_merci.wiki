@@ -64,6 +64,7 @@
 
 * **Para quem serão fornecidas essas características e benefícios?**
 <p align = "justify" >
+    Abaixo estão detalhados os usuários identificados para a utilização do sistema e o seu relacionamento com o mesmo.
 </p>
 
 <br></br>
@@ -71,8 +72,9 @@
 #### Resumo dos usuários
 
 | Nome      | Descrição | Responsabilidade | Envolvido | 
-| --        |    --     |       --         |    --     | 
-| --        |    --     |       --         |    --     |
+|   --      |     --    |        --        |      --   |        
+| Admin     |  Usuário primário do sistema       | Visualização de certas informações de usuário, gerenciamento dos produtos cadastrados no sistema, categorias e de outros usuários da aplicação | Desenvolvedores do sistema e empregados | 
+| Usuário padrão | Usuário primário do sistema   | Cadastro no sistema, atualização de seus dados pessoais, consulta e filtragem de produtos no sistema e gerenciamento de compras de produtos   | Consumidores e interessados |
 
 <br></br>
 
@@ -94,7 +96,7 @@
 ### 5W2H
 
 <p align = "justify">
-    Para melhor explicar a proposta da nossa aplicação e esclarecer possíveis questionamentos foi utilizada a aproximação 5W2H, permitindo registrar um certo fluxo de trabalho de maneira sistemática e organizada, prevenindo contra desentendimentos na comunicação.
+    Para explicar melhor a proposta da nossa aplicação e esclarecer possíveis questionamentos foi utilizada a aproximação 5W2H, permitindo registrar um certo fluxo de trabalho de maneira sistemática e organizada, prevenindo contra desentendimentos na comunicação.
 </p>
 
 * **What (o que será feito?)** 
