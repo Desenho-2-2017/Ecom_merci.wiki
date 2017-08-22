@@ -22,11 +22,16 @@
 
 * **Que problema isso resolve?**
 
+<p align = "justify">
+    Para a identificação do principal problema relacionado ao comércio que o sistema procura resolver foi utilizado o diagrama de Ishikawa, mais comumente nomeado diagrama de fishbones. Inspecionando as diversas causas e efeitos foi possível determinar os principais motivos que podem contribuir para problemas na compra ou procura de um produto em lojas físicas.
+<p>
+
 |Tipo      | Descrição | 
 | --       |    --     |
-| Problema |     --    |  
-| Impacto  |     --    |  
-| Solução  |     --    | 
+| Problema | Dificuldade para realização de compras |
+| Afeta    | Empreendedores e consumidores |  
+| Impacto  | Limitação do mercado e comércio |  
+| Solução  | Sistema E-commerce adaptável para as mais diversas situações de comércio | 
 
 <br></br>
 
