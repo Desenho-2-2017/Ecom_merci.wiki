@@ -30,7 +30,7 @@
 | --       |    --     |
 | Problema | Dificuldade para realização de compras |
 | Afeta    | Empreendedores e consumidores |  
-| Impacto  | Limitação do mercado e comércio |  
+| Impacto  | Limitação do comércio |  
 | Solução  | Sistema E-commerce adaptável para as mais diversas situações de comércio | 
 
 <br></br>
