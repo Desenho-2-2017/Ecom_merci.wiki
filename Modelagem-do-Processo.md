@@ -9,10 +9,72 @@ A seguir será exibida a modelagem do processo para o desenvolvimento desse proj
 
 ## Modelagem do Processo
 
-![Modelagem](http://i.imgur.com/DOx4Swl.png)
+![Modelagem](http://i.imgur.com/iacd3TI.png)
 
-Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imagem ampliada]( https://camo.githubusercontent.com/4475e8edf6e3bfc4d7c1816165bc65f244614288/687474703a2f2f692e696d6775722e636f6d2f444f783453776c2e706e67 "Modelagem do processo")
+Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imagem ampliada]( https://camo.githubusercontent.com/8f065ed5168aaa08fad7fa8d7ae8cc0b465ead95/687474703a2f2f692e696d6775722e636f6d2f696163643354492e706e67 "Modelagem do processo")
 
+**Observação:** O subprocesso Gerenciar mudança, representado na Modelagem do Processo com o ícone XXX indica, de acordo com o BPMN 2.0 que é um evento que pode ser ativado em qualquer momento do processo. Vide [BPMN 2.0](http://www.omg.org/spec/BPMN/2.0/)
+
+## Descrição das atividades
+
+### Identificar situação problema
+<p align = "justify">O domínio foi estudado e compreendido. Nessa etapa, pretende-se identificar o problema, a partir de sua causa raíz.
+
+**Artefato de saída:** Documento de visão com Diagrama de Fishbone.
+
+### Identificação dos evolvidos
+<p align = "justify">Identificar os envolvidos continua a identificação do problema. Nessa etapa, busca-se compreender as necessidades e conhecer cada stakeholder e a forma com que interage com o domínio.
+
+**Artefato de saída:** Documento de visão, com adição de Rich Picture e identificação das personas.
+
+### Identificar épicos
+<p align = "justify">Identificar a partir do tema de investimento e da situação problema, os seguimentos dos épicos para o projeto.
+ 
+**Artefato de saída:** Documento de visão, com Epic Backlog.
+
+### Selecionar e detalhar épicos
+<p align = "justify">Acontece o detalhamento dos épicos, com a identificação dos requisitos não funcionais. 
+
+**Artefato de saída:** Documento de visão, com Epic Backlog.
+
+### Identificar features
+<p align = "justify">A partir dos épicos detalhados são identificadas as features de cada um.
+
+**Artefato de saída:** Documento de arquitetura.
+
+### Priorizar features
+<p align = "justify">As features já identificadas são detalhadas. Alguns diagramas são feitos para obter melhor detalhamentos dessas features.
+
+**Artefato de saída:** Backlog do programa.
+
+### Revisar requisitos não funcionais
+<p align = "justify">Os requisitos não funcionais já foram previamente identificados com o detalhamento dos épicos. Após o detalhamento e entendimento das features, ocorre a revisão desses requisitos.
+
+**Artefato de saída:** Documento de visão.
+
+### Planejar incrementos
+<p align = "justify">Ocorre a organização das features e sincronização entre features e user stories, que serão detalhadas mais a frente.
+
+**Artefato de saída:** Roadmap.
+
+### Detalhar User Stories
+<p align = "justify">A partir das features detalhadas e priorizadas, as User Stories são detalhadas pelo usuário.
+
+**Artefato de saída:** Backlog do produto.
+
+### Priorizar e estimar User Stories
+<p align = "justify">Conforme critério de negócio da sprint, as User Stories são priorizadas e estimadas pelo time de desenvolvimento.
+
+### Planejar Sprint
+<p align = "justify">As User Stories são planejadas para a Sprint.
+
+**Artefato de saída:**Sprint backlog.
+
+### Executar Sprint
+<p align = "justify"> O desenvolvimento das Users Stories é realizado pelo time de desenvolvimento.
+
+### Revisar Sprint
+<p align = "justify">Os pontos concluídos na sprint são verificados e assim ocorre a atualização do Backlog do produto, do roadmap.
 
 ## Subprocesso Gerenciar Mudança
 
@@ -20,6 +82,20 @@ Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imag
 
 Para visualizar melhor o subprocesso, acesse a versão ampliada da imagem:
 [Imagem ampliada](https://camo.githubusercontent.com/b7eac50a550b92cbaa5183023bed04b3b099a0a8/687474703a2f2f692e696d6775722e636f6d2f4a71324e5579342e706e67 "Gerenciar Mudança")
+
+## Descrição das atividades
+
+### Analisar trabalho realizado
+<p align = "justify">É avaliada a origem da mudança.
+
+**Artefato de entrada:** A mudança identificada
+### Analisar mudança
+<p align = "justify">É verificada a necessidade real de aplicar a mudança e em quais artefatos ela se aplica.
+
+### Atualizar artefato
+<p align = "justify">O artefato que será alterado é atualizado.
+
+**Artefato de saída:**Artefato atualizado.
 
 Conheça mais sobre o 
 [SAFE](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf)
