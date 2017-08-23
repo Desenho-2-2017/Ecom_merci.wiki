@@ -1,4 +1,4 @@
-## 1. Plano de Gerencia de Riscos
+## 1. Objetivo 
 ## 2. Estrutura Analítica de Risco
 ## 2.1 Descrição dos Itens da Estrutura analítica de Risco
 ### 2.1.1 Técnico
