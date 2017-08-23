@@ -1,8 +1,8 @@
 # E-commerce Wiki!
 
 * **1. [[Home]]**
-* **2. [[Modelagem do Processo]]**  
-* **3. [[Documento de Visão]]**
+* **2. [[Documento de Visão]]**  
+* **3. [[Modelagem do Processo]]**
 * **4. [[Quadro 5W2H]]**  
 * **5. [[Documento de Arquitetura]]** 
 * **6. [[Epics]]** 
