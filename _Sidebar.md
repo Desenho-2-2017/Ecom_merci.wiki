@@ -16,5 +16,5 @@
 
 ## Sprints
 
-* **[[Sprint 0]]**
-* **[[Sprint 1]]**
+* **[[Iteração 1]]**
+* **[[Iteração 2]]**
