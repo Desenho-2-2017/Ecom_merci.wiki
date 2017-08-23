@@ -12,7 +12,8 @@
 * **10. [[Protótipo]]**  
 * **11. [[Rich Picture]]**
 * **12. [[Guia de estilo - Código]]**  
-* **13. [[Elicitação de Requisitos]]**    
+* **13. [[Elicitação de Requisitos]]**  
+* **14. [[Gerenciamento de Projeto]]**    
 
 ## Sprints
 
