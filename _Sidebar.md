@@ -4,13 +4,15 @@
 * **2. [[Modelagem do Processo]]**  
 * **3. [[Documento de Visão]]**
 * **4. [[Quadro 5W2H]]**  
-* **5. [[Documento de Arquitetura]]**  
-* **6. [[Diagrama de Fishbone]]**  
-* **7. [[Guia de Estilo - Interface]]**    
-* **8. [[Protótipo]]**  
-* **9. [[Rich Picture]]**
-* **10. [[Guia de estilo - Código]]**  
-* **11. [[Elicitação de Requisitos]]**    
+* **5. [[Documento de Arquitetura]]** 
+* **6. [[Epics]]** 
+* **7. [[Features]]** 
+* **8. [[Diagrama de Fishbone]]**  
+* **9. [[Guia de Estilo - Interface]]**    
+* **10. [[Protótipo]]**  
+* **11. [[Rich Picture]]**
+* **12. [[Guia de estilo - Código]]**  
+* **13. [[Elicitação de Requisitos]]**    
 
 ## Sprints
 
