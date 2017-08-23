@@ -5,11 +5,11 @@
 
 ## Finalidade
 
-A finalidade do Documento de Arquitetura é definir um modelo arquitetural a ser aplicado no desenvolvimento de software. Tal documento serve para estabelecer decisões significativas do ponto de vista da arquitetura tomadas a respeito do projeto.
+<p align = "justify">A finalidade do Documento de Arquitetura é definir um modelo arquitetural a ser aplicado no desenvolvimento de software. Tal documento serve para estabelecer decisões significativas do ponto de vista da arquitetura tomadas a respeito do projeto.
 
 ## Escopo
 
-Este Documento de Arquitetura explica detalhadamente o modelo de arquitetura utilizado no desenvolvimento do software Ecom_merci. A implementação das estórias de usuário do sistema a ser desenvolvido fará uso dessa arquitetura.
+<p align = "justify">Este Documento de Arquitetura explica detalhadamente o modelo de arquitetura utilizado no desenvolvimento do software Ecom_merci. A implementação das estórias de usuário do sistema a ser desenvolvido fará uso dessa arquitetura.
 
 ## Referências
 
