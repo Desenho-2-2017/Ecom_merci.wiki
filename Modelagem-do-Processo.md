@@ -9,17 +9,17 @@ A seguir será exibida a modelagem do processo para o desenvolvimento desse proj
 
 ## Modelagem do Processo
 
-![Modelagem](http://i.imgur.com/FFMVxTJ.png)
+![Modelagem](http://i.imgur.com/DOx4Swl.png)
 
-Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imagem ampliada]( https://camo.githubusercontent.com/eeab84141cc361a8a59ce71ac894400df6591c08/687474703a2f2f692e696d6775722e636f6d2f46464d5678544a2e706e67 "Modelagem do processo")
+Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imagem ampliada]( https://camo.githubusercontent.com/4475e8edf6e3bfc4d7c1816165bc65f244614288/687474703a2f2f692e696d6775722e636f6d2f444f783453776c2e706e67 "Modelagem do processo")
 
 
 ## Subprocesso Gerenciar Mudança
 
-![GerenciarMudanca](http://i.imgur.com/04n0omI.png)
+![GerenciarMudanca](http://i.imgur.com/Jq2NUy4.png)
 
 Para visualizar melhor o subprocesso, acesse a versão ampliada da imagem:
-[Imagem ampliada](https://camo.githubusercontent.com/d47a449d5a7e74d2a1bbbc6506a6b53f507d57ce/687474703a2f2f692e696d6775722e636f6d2f30346e306f6d492e706e67 "Gerenciar Mudança")
+[Imagem ampliada](https://camo.githubusercontent.com/b7eac50a550b92cbaa5183023bed04b3b099a0a8/687474703a2f2f692e696d6775722e636f6d2f4a71324e5579342e706e67 "Gerenciar Mudança")
 
 Conheça mais sobre o 
 [SAFE](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf)
