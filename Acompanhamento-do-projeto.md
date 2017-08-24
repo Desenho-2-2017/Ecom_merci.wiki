@@ -1,8 +1,7 @@
 # Cronograma
-<p align = "justify">O cronograma foi desenvolvido com o apoio do software Gantter. [Veja o cronograma do projeto].
-
+<p align = "justify">O cronograma foi desenvolvido com o apoio do software Gantter. 
 # Kanban
-<p align = "justify">As tarefas relacionadas ao projeto são adicionadas ao kanban, ferramenta que permite a gerência dos andamento das atividades. Foi definido entre os membros da equipe a auto atribuição da tarefa. O Kanban disponibilizado pelo [Trello](https://trello.com/b/4UWYTMhE/desenho) foi utilizado pela equipe.  
+<p align = "justify">As tarefas relacionadas ao projeto são adicionadas ao kanban, ferramenta que permite a gerência dos andamento das atividades. Foi definido entre os membros da equipe a auto atribuição da tarefa. 
 
 # Burndown
 <p align = "justify">O Burndown é um tipo de representação em gráfico que compara a quantidade de pontos de User Stories planejadas com os pontos de fato concluídos. Esse tipo de comparação favorece o amadurecimento relacionado à realização das estimativas de pontos de User Stories em uma Sprint. Está associado também ao Velocity do time.
