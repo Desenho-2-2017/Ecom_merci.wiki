@@ -16,7 +16,6 @@ ___
 >##### [6.2 Resumo das capacidades](#capacidades)
 >##### [6.3 Matriz de Features e benefícios](#fab)
 
-
 >#### [7. Requisitos não funcionais](#rnf)
 ___
 
@@ -118,13 +117,6 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adquira os
 | Manter Produto             |     --                |  
 | Manter Categorias          |     --                | 
 | Manter Carrinho de compras |     --                |   
-
-<br>
-
-* **Para quem serão fornecidas essas características e benefícios?**
-<p align = "justify" >
-    Abaixo estão detalhados os usuários identificados para a utilização do sistema e o seu relacionamento com o mesmo.
-</p>
 
 <br>
 
