@@ -10,56 +10,18 @@ ___
 
 
 ## 1. Introdução
-Este artefato apresenta as justificativas para o desenvolvimento da aplicação Web Ecom_merci, auxiliando na compreensão do contexto em que a aplicação está inserida, assim como os objetivos e metas que a equipe da disciplina de Desenho de Software procura alcançar com o desenvolvimento deste sistema. Além destas descrições do sistema serão apresentados esquemas e diagramas que garantem a visibilidade do funcionamento e de certas características do sistema para a equipe, permitindo que os mesmos possam trabalhar de uma maneira produtiva e sincronizada.   
+Este artefato apresenta as justificativas para o desenvolvimento da aplicação Web Ecom_merci, auxiliando na compreensão do contexto em que a aplicação está inserida, assim como os objetivos e metas que a equipe da disciplina de Desenho de Software procura alcançar com o desenvolvimento deste sistema. Além destas descrições do sistema serão apresentados esquemas e diagramas que garantem a visibilidade do funcionamento e de certas características do sistema para a equipe, permitindo que os mesmos possam trabalhar de uma maneira produtiva e sincronizada.
 
->### 1.1 Propósito
+>### 1.1 Visão Geral
+>O e-commerce é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, permitindo que os consumidores possam adquirir diversos produtos ou serviços. 
 
->O objetivo do documento de visão é definir todos os requisitos e o escopo inicial do projeto, selecionando os pontos principais que deverão ser abordados durante sua primeira parte.
-Define as necessidades dos usuários, do projeto e da equipe, especificando a importância do projeto para as partes envolvidas e também pontuando suas restrições e dificuldades.
-
-
->### 1.2 Problema
-
->É visado cada vez mais entre empresários expandir seus negócios e aumentar o tamanho de sua clientela, afinal o mercado esta cada vez mais competitivo, seja ele físico ou virtual.
-Assim, o Ecom_merci tem como finalidade desenvolver uma aplicação que atenda este nicho específico de empresários que visam expandir seu alcance. Terá como foco também auxiliar na organização de seus produtos.
-
->### 1.3 Escopo
-
->O Ecom_merci permite ao administrador gerir usuários e seus produtos, assim como organizá-los da forma desejada. Permitirá também a realização da compra online fornecendo conforto ao usuário.
-
-## 2. Descrição das Parte Envolvidas
-
-| Nome      | Descrição | Responsabilidade | Envolvido | 
-|   --      |     --    |        --        |      --   |        
-| Admin     |  Usuário primário do sistema       | Administrar o e-commerce | Desenvolvedores do sistema e Dono | 
-| Usuário padrão | Usuário primário do sistema   | Consumir os Produtos   | Clientes e Interessados |
+>### 1.2 Propósito
+>Um dos principais objetivos da construção do sistema Ecom_merci é oferecer um sistema capaz de se adaptar à diferentes contextos de aplicações Web voltadas para o comércio eletrônico, servindo como base para a constução de sistemas que contribuem para a remoção das barreiras de tempo e distância no comércio.  
 
 
-
-## 3. Visão Geral do Produto
-
---Vai ser organizado galera relaxa
-
-O e-commerce é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, permitindo que os consumidores possam adquirir diversos produtos ou serviços. 
-
-O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, fornecendo uma forma dinâmica de categorização de seus produtos.
-
- gestão de usuários, o cadastro e gerência de produtos e a criação dinâmica de categorias para enquadrar os produtos.
-Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira os produtos desejados.
-
-<br></br>
-
-* **Por que construir este produto, sistema ou aplicação?**
-<p align = "justify">
-    Um dos principais objetivos da construção do sistema Ecom_merci é oferecer um sistema capaz de se adaptar à diferentes contextos de aplicações Web voltadas para o comércio eletrônico, servindo como base para a constução de sistemas que contribuem para a remoção das barreiras de tempo e distância no comércio.  
-</p>
-
-<br></br>
-
-* **Que problema isso resolve?**
-
-<p align = "justify">
-    Para a identificação do principal problema relacionado ao comércio que o sistema procura resolver foi utilizado o diagrama de Ishikawa, mais comumente nomeado diagrama de fishbones. Inspecionando as diversas causas e efeitos foi possível determinar os principais motivos que podem contribuir para problemas na compra ou procura de um produto em lojas físicas.
+>### 1.3 Problema
+>É visado cada vez mais entre empresários expandir seus negócios e aumentar o tamanho de sua clientela, afinal o mercado esta cada vez mais competitivo, seja ele físico ou virtual.Assim, o Ecom_merci tem como finalidade desenvolver uma aplicação que atenda este nicho específico de empresários que visam expandir seu alcance. Terá como foco também auxiliar na organização de seus produtos.
+Para a identificação do principal problema relacionado ao comércio que o sistema procura resolver foi utilizado o diagrama de Ishikawa, mais comumente nomeado diagrama de Fishbones. Inspecionando as diversas causas e efeitos foi possível determinar os principais motivos que podem contribuir para problemas na compra ou procura de um produto em lojas físicas.
 <p>
 
 |Tipo      | Descrição | 
@@ -79,7 +41,45 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
 
 <br></br>
 
-* **Que características e benefícios serão fornecidos?**
+
+
+## 2. Descrição das Parte Envolvidas
+>O foco do projeto é em dois tipos de usuários, um deles é o administrador, e dono, do sistema. Este é responsável por gerenciar todos os aspectos da aplicação.
+Outro foco é o usuário cadastrado, este é o alvo da aplicação, ele será o consumidor dos produtos.
+Há também o usuário não cadastrado, o qual poderá apenas visualizar os produtos e se cadastrar.
+
+| Nome      | Descrição | Responsabilidade | Envolvido | 
+|   --      |     --    |        --        |      --   |        
+| Admin     |  Usuário primário do sistema       | Administrar o e-commerce | Dono da Aplicação | 
+| Usuário padrão | Usuário primário do sistema   | Consumir os Produtos   | Clientes e Interessados |
+
+
+
+## 3. Visão Geral do Produto
+
+>### 1.3 Escopo
+
+>O Ecom_merci permite ao administrador gerir usuários e seus produtos, assim como organizá-los da forma desejada. Permitirá também a realização da compra online fornecendo conforto ao usuário.
+<br><br>
+
+>### 3.1 Perspectiva do Produto
+>O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, fornecendo uma forma dinâmica de categorização de seus produtos.
+
+>### 3.2 Resumo das Capacidades
+> gestão de usuários, o cadastro e gerência de produtos e a criação dinâmica de categorias para enquadrar os produtos.
+Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira os produtos desejados.
+
+>AQUI JA VEM OS EPICOS
+
+
+
+
+
+
+
+
+<br></br>
+
 
 **Recursos gerais:**
 - Sistema de autenticação
