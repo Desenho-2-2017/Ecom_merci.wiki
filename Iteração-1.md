@@ -2,7 +2,7 @@
 
 ### Duração
 
-**2 semanas:** Segunda-feira, 14 de agosto de 2017 (14/08/2017) ~ Sábado, 19 de agosto de 2017 (24/08/2017)
+**2 semanas:** Segunda-feira, 14 de agosto de 2017 (14/08/2017) ~ Sábado, 24 de agosto de 2017 (24/08/2017)
 
 ### Papéis
 
