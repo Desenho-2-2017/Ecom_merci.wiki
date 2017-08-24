@@ -19,7 +19,7 @@ O incremento dentro dessas 2 semanas foi caracterizado, em especial, pelo proces
 
 > [Questionário com stakeholders](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos)
 
-> Rich Picture
+> [Rich Picture](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Rich-Picture)
 
 > [Diagrama de Fishbone](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Diagrama-de-Fishbone)
 
