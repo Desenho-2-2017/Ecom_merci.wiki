@@ -4,12 +4,12 @@
 
 ### Duração
 
-**2 semanas:** Segunda-feira, 14 de agosto de 2017 (14/08/2017) ~ Sábado, 19 de agosto de 2017 (19/08/2017)
+**2 semanas:** 
 
 ### Papéis
 
 * **Scrum Master:** Renata Francelino
-* **Product Owner:** Mateus de Morais
+* **Product Owner:** Vinicius Rodrigues
 
 ## Sprint Backlog (x pontos)
 
