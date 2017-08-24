@@ -42,4 +42,4 @@ O projeto [_Ecom_merci_](https://desenho-2-2017.github.io/Ecom_merci/) vem para 
 <p align = "justify">O planejamento de incremento de programa (PI Planning) fornece uma visão geral do que deve ser entregue, através do Roadmap, de forma que os incrementos sejam melhores gerenciados.
 
 ## 7. Gerenciamento de Mudança
-<p align = "justify">As mudanças de escopo que ocorrerem no decorrer do projeto serão tratadas segundo o subprocesso [Gerenciar Mudança](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Modelagem-do-Processo#subprocesso-gerenciar-mudan%C3%A7a).
+As mudanças de escopo que ocorrerem no decorrer do projeto serão tratadas segundo o subprocesso [Gerenciar Mudança](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Modelagem-do-Processo#subprocesso-gerenciar-mudan%C3%A7a).
