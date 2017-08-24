@@ -15,7 +15,7 @@
 * **12. [[Guia de estilo - Código]]**  
 * **13. [[Elicitação de Requisitos]]**
 * **14. [[Gerenciamento de Projeto]]**
-* **14. [[Plano de Gerenciamento de Escopo]]**
+* **15. [[Plano de Gerenciamento de Escopo]]**
 
 ## Iterações
 
