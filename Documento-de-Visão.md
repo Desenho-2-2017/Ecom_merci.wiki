@@ -9,7 +9,7 @@ ___
 
 >#### [4. Problema](#problema)
 
->#### [5. Descrição das Parte Envolvidas](#envolvidos)
+>#### [5. Descrição das Partes Envolvidas](#envolvidos)
 
 >#### [6. TODO](#todo)
 >##### [6.1 Escopo](#escopo)
