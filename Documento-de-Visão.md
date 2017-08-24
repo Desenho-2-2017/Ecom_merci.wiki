@@ -12,14 +12,31 @@ ___
 ## 1. Introdução
 Este artefato apresenta as justificativas para o desenvolvimento da aplicação Web Ecom_merci, auxiliando na compreensão do contexto em que a aplicação está inserida, assim como os objetivos e metas que a equipe da disciplina de Desenho de Software procura alcançar com o desenvolvimento deste sistema. Além destas descrições do sistema serão apresentados esquemas e diagramas que garantem a visibilidade do funcionamento e de certas características do sistema para a equipe, permitindo que os mesmos possam trabalhar de uma maneira produtiva e sincronizada.
 
->### 1.1 Visão Geral
+### 2 Visão Geral
 >O e-commerce é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, permitindo que os consumidores possam adquirir diversos produtos ou serviços. 
+>O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, fornecendo uma forma dinâmica de categorização de seus produtos.
 
->### 1.2 Propósito
+
+### 3 Propósito
 >Um dos principais objetivos da construção do sistema Ecom_merci é oferecer um sistema capaz de se adaptar à diferentes contextos de aplicações Web voltadas para o comércio eletrônico, servindo como base para a constução de sistemas que contribuem para a remoção das barreiras de tempo e distância no comércio.  
+Para explicar melhor a proposta da nossa aplicação e esclarecer possíveis questionamentos foi utilizada a aproximação 5W2H, permitindo registrar um certo fluxo de trabalho de maneira sistemática e organizada, prevenindo contra desentendimentos na comunicação.
+
+* **What (o que será feito?)** 
+* **Why (por que será feito?)**
+* **Where (onde será feito?)**
+* **When (quando?)** 
+* **Who (por quem será feito?)**
+
+E os 2H: 
+
+* **How (como será feito?)**
+* **How much (quanto vai custar?)**
+
+Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]] 
 
 
->### 1.3 Problema
+
+>### 4. Problema
 >É visado cada vez mais entre empresários expandir seus negócios e aumentar o tamanho de sua clientela, afinal o mercado esta cada vez mais competitivo, seja ele físico ou virtual.Assim, o Ecom_merci tem como finalidade desenvolver uma aplicação que atenda este nicho específico de empresários que visam expandir seu alcance. Terá como foco também auxiliar na organização de seus produtos.
 Para a identificação do principal problema relacionado ao comércio que o sistema procura resolver foi utilizado o diagrama de Ishikawa, mais comumente nomeado diagrama de Fishbones. Inspecionando as diversas causas e efeitos foi possível determinar os principais motivos que podem contribuir para problemas na compra ou procura de um produto em lojas físicas.
 <p>
@@ -43,7 +60,7 @@ Para a identificação do principal problema relacionado ao comércio que o sist
 
 
 
-## 2. Descrição das Parte Envolvidas
+## 5. Descrição das Parte Envolvidas
 >O foco do projeto é em dois tipos de usuários, um deles é o administrador, e dono, do sistema. Este é responsável por gerenciar todos os aspectos da aplicação.
 Outro foco é o usuário cadastrado, este é o alvo da aplicação, ele será o consumidor dos produtos.
 Há também o usuário não cadastrado, o qual poderá apenas visualizar os produtos e se cadastrar.
@@ -55,29 +72,17 @@ Há também o usuário não cadastrado, o qual poderá apenas visualizar os prod
 
 
 
-## 3. Visão Geral do Produto
+## 6. <Titulo falando do escopo e ect>
 
->### 1.3 Escopo
+>### 6.3 Escopo
 
 >O Ecom_merci permite ao administrador gerir usuários e seus produtos, assim como organizá-los da forma desejada. Permitirá também a realização da compra online fornecendo conforto ao usuário.
 <br><br>
 
->### 3.1 Perspectiva do Produto
->O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, fornecendo uma forma dinâmica de categorização de seus produtos.
 
->### 3.2 Resumo das Capacidades
+>### 6.2 Resumo das Capacidades
 > gestão de usuários, o cadastro e gerência de produtos e a criação dinâmica de categorias para enquadrar os produtos.
 Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira os produtos desejados.
-
->AQUI JA VEM OS EPICOS
-
-
-
-
-
-
-
-
 <br></br>
 
 
@@ -90,7 +95,7 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
 
 <br></br>
 
-#### Matriz de Features e benefícios (FAB)
+>#### 6.4 Matriz de Features e benefícios (FAB)
 
 |           Feature          | Hipótese de benefício | 
 |           --               |     --                |  
@@ -106,12 +111,7 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
     Abaixo estão detalhados os usuários identificados para a utilização do sistema e o seu relacionamento com o mesmo.
 </p>
 
-<br></br>
-
-#### Resumo dos usuários
-
-
-<br></br>
+>### 7. Requisitos Não funcionais
 
 * **Que desempenho, confiabilidade e escalabilidade devem oferecer?**
 
@@ -131,18 +131,4 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
 ### 5W2H
 
 <p align = "justify">
-    Para explicar melhor a proposta da nossa aplicação e esclarecer possíveis questionamentos foi utilizada a aproximação 5W2H, permitindo registrar um certo fluxo de trabalho de maneira sistemática e organizada, prevenindo contra desentendimentos na comunicação.
-</p>
-
-* **What (o que será feito?)** 
-* **Why (por que será feito?)**
-* **Where (onde será feito?)**
-* **When (quando?)** 
-* **Who (por quem será feito?)**
-
-E os 2H: 
-
-* **How (como será feito?)**
-* **How much (quanto vai custar?)**
-
-Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]] 
+    
