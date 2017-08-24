@@ -1,24 +1,40 @@
 ## Sumário
 ___
 
-#### [1. Introdução](#1-introdução-1)
->##### [1.1 Propósito](#11-propósito-1)
->##### [1.2 Problema](#12-problema-1)
->##### [1.3 Escopo](#13-escopo-1)
+>#### [1. Introdução](#introducao)
+
+>#### [2. Visão Geral](#visao)
+
+>#### [3. Propósito](#proposito)
+
+>#### [4. Problema](#problema)
+
+>#### [5. Descrição das Parte Envolvidas](#envolvidos)
+
+>#### [6. TODO](#todo)
+>##### [6.1 Escopo](#escopo)
+>##### [6. Resumo das capacidades](#capacidades)
+>##### [6. Matriz de Features e benefícios](#fab)
+
+
+>#### [7. Requisitos não funcionais](#rnf)
 ___
 
+<br>
 
+><h3 name="introducao"> 1. Introdução
 
->## 1. Introdução
 <p align = "justify">Este artefato apresenta as justificativas para o desenvolvimento da aplicação Web Ecom_merci, auxiliando na compreensão do contexto em que a aplicação está inserida, assim como os objetivos e metas que a equipe da disciplina de Desenho de Software procura alcançar com o desenvolvimento deste sistema. Além destas descrições do sistema serão apresentados esquemas e diagramas que garantem a visibilidade do funcionamento e de certas características do sistema para a equipe, permitindo que os mesmos possam trabalhar de uma maneira produtiva e sincronizada.</p>
 <br>
 
->### 2. Visão Geral
+><h3 name="visao"> 2. Visão Geral
+
 <p align = "justify">O e-commerce é uma modalidade de comércio que realiza suas transações financeiras por meio de dispositivos e plataformas eletrônicas, como computadores e celulares, permitindo que os consumidores possam adquirir diversos produtos ou serviços.</p>
 <p align = "justify">O objetivo do Ecom_merci  é a criação de uma ferramenta voltada para o mercado virtual que ajudará empreendedores a criar de forma mais simplificada seus WebApps em formato de e-commerce, fornecendo uma forma dinâmica de categorização de seus produtos.</p>
 <br>
 
->### 3. Propósito
+><h3 name="proposito"> 3. Propósito
+
 <p align = "justify">Um dos principais objetivos da construção do sistema Ecom_merci é oferecer um sistema capaz de se adaptar à diferentes contextos de aplicações Web voltadas para o comércio eletrônico, servindo como base para a constução de sistemas que contribuem para a remoção das barreiras de tempo e distância no comércio.  
 Para explicar melhor a proposta da nossa aplicação e esclarecer possíveis questionamentos foi utilizada a aproximação 5W2H, permitindo registrar um certo fluxo de trabalho de maneira sistemática e organizada, prevenindo contra desentendimentos na comunicação.
 
@@ -37,7 +53,8 @@ Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]]
 
 <br>
 
->### 4. Problema
+><h3 name="problema"> 4. Problema
+
 <p align = "justify">É visado cada vez mais entre empresários expandir seus negócios e aumentar o tamanho de sua clientela, afinal o mercado esta cada vez mais competitivo, seja ele físico ou virtual.Assim, o Ecom_merci tem como finalidade desenvolver uma aplicação que atenda este nicho específico de empresários que visam expandir seu alcance. Terá como foco também auxiliar na organização de seus produtos.
 <p align = "justify">Para a identificação do principal problema relacionado ao comércio que o sistema procura resolver foi utilizado o diagrama de Ishikawa, mais comumente nomeado diagrama de Fishbones. Inspecionando as diversas causas e efeitos foi possível determinar os principais motivos que podem contribuir para problemas na compra ou procura de um produto em lojas físicas.</p>
 
@@ -58,7 +75,8 @@ Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]]
 
 <br>
 
->## 5. Descrição das Parte Envolvidas
+><h3 name="envolvidos"> 5. Descrição das Parte Envolvidas
+
 <p align = "justify">O foco do projeto é em dois tipos de usuários, um deles é o administrador, e dono, do sistema. Este é responsável por gerenciar todos os aspectos da aplicação.</p>
 <p align = "justify">Outro foco é o usuário cadastrado, este é o alvo da aplicação, ele será o consumidor dos produtos.
 Há também o usuário não cadastrado, o qual poderá apenas visualizar os produtos e se cadastrar.</p>
@@ -69,15 +87,15 @@ Há também o usuário não cadastrado, o qual poderá apenas visualizar os prod
 | Usuário padrão | Usuário primário do sistema   | Consumir os Produtos   | Clientes e Interessados |
 <br>
 
->## 6. <Titulo falando do escopo e ect>
+><h3 name="TODO"> 6. <Titulo falando do escopo e ect>
 
->### 6.1 Escopo
+><h4 name="escopo"> 6.1 Escopo
 
 <p align = "justify">O Ecom_merci permite ao administrador gerir usuários e seus produtos, assim como organizá-los da forma desejada. Permitirá também a realização da compra online fornecendo conforto ao usuário.</p>
 
 <br>
 
->### 6.2 Resumo das Capacidades
+><h4 name="capacidades"> 6.2 Resumo das Capacidades
  Gestão de usuários, o cadastro e gerência de produtos e a criação dinâmica de categorias para enquadrar os produtos.
 Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira os produtos desejados.
 <br></br>
@@ -92,7 +110,7 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
 
 <br>
 
->#### 6.3 Matriz de Features e benefícios (FAB)
+><h4 name="fab"> 6.3 Matriz de Features e benefícios (FAB)
 
 |           Feature          | Hipótese de benefício | 
 |           --               |     --                |  
@@ -110,7 +128,7 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
 
 <br>
 
->### 7. Requisitos Não funcionais
+><h3 name="rnf"> 7. Requisitos Não funcionais
 
 * **Que desempenho, confiabilidade e escalabilidade devem oferecer?**
 
@@ -127,7 +145,4 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira o
 
 <br>
 
-### 5W2H
-
-<p align = "justify">
     
