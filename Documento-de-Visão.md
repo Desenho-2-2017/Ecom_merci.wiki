@@ -55,7 +55,7 @@ Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]]
 
 ><h3 name="problema"> 4. Problema
 
-<p align = "justify">É visado cada vez mais entre empresários expandir seus negócios e aumentar o tamanho de sua clientela, afinal o mercado esta cada vez mais competitivo, seja ele físico ou virtual.Assim, o Ecom_merci tem como finalidade desenvolver uma aplicação que atenda este nicho específico de empresários que visam expandir seu alcance. Terá como foco também auxiliar na organização de seus produtos.
+<p align = "justify">É visado cada vez mais entre empresários expandir seus negócios e aumentar o tamanho de sua clientela, afinal o mercado esta cada vez mais competitivo, seja ele físico ou virtual. Assim, o Ecom_merci tem como finalidade desenvolver uma aplicação que atenda este nicho específico de empresários que visam expandir seu alcance. Terá como foco também auxiliar na organização de seus produtos.
 <p align = "justify">Para a identificação do principal problema relacionado ao comércio que o sistema procura resolver foi utilizado o diagrama de Ishikawa, mais comumente nomeado diagrama de Fishbones. Inspecionando as diversas causas e efeitos foi possível determinar os principais motivos que podem contribuir para problemas na compra ou procura de um produto em lojas físicas.</p>
 
 |Tipo      | Descrição | 
@@ -75,16 +75,16 @@ Neste link poderá ter acesso ao nosso [[5W2H|Quadro 5W2H]]
 
 <br>
 
-><h3 name="envolvidos"> 5. Descrição das Parte Envolvidas
+><h3 name="envolvidos"> 5. Descrição das Partes Envolvidas
 
-<p align = "justify">O foco do projeto é em dois tipos de usuários, um deles é o administrador, e dono, do sistema. Este é responsável por gerenciar todos os aspectos da aplicação.</p>
-<p align = "justify">Outro foco é o usuário cadastrado, este é o alvo da aplicação, ele será o consumidor dos produtos.
+<p align = "justify">O foco do projeto é em dois tipos de usuários, um deles é o administrador, ou seja, o dono do sistema. Este é responsável por gerenciar todos os aspectos da aplicação.</p>
+<p align = "justify">Outro foco é o usuário cadastrado, este é o alvo da aplicação pois será o consumidor dos produtos.
 Há também o usuário não cadastrado, o qual poderá apenas visualizar os produtos e se cadastrar.</p>
 
 | Nome      | Descrição | Responsabilidade | Envolvido | 
 |   --      |     --    |        --        |      --   |        
-| Admin     |  Usuário primário do sistema       | Administrar o e-commerce | Dono da Aplicação | 
-| Usuário padrão | Usuário primário do sistema   | Consumir os Produtos   | Clientes e Interessados |
+| Admin     |  Usuário primário do sistema       | Visualização de certas informações de usuário, gerenciamento dos produtos cadastrados no sistema, categorias e de outros usuários da aplicação | Desenvolvedores do sistema e empregados | 
+| Usuário padrão | Usuário primário do sistema   | Cadastro no sistema, atualização de seus dados pessoais, consulta e filtragem de produtos no sistema e gerenciamento de compras de produtos | Clientes e Interessados |
 <br>
 
 ><h3 name="TODO"> 6. <Titulo falando do escopo e ect>
@@ -96,8 +96,8 @@ Há também o usuário não cadastrado, o qual poderá apenas visualizar os prod
 <br>
 
 ><h4 name="capacidades"> 6.2 Resumo das Capacidades
- Gestão de usuários, o cadastro e gerência de produtos e a criação dinâmica de categorias para enquadrar os produtos.
-Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adiquira os produtos desejados.
+ Gestão de usuários, cadastro e gerência de produtos e criação dinâmica de categorias para enquadrar os produtos.
+Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adquira os produtos desejados.
 <br></br>
 
 
