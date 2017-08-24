@@ -1,10 +1,10 @@
 ## Metodologia
 
-<p align = "justify">O SAFE(Scaled Agile Framework) é um framework escalável que utiliza metodologias ágeis. Dividido em três níveis, Portfólio, Programa e Time, tende a ser um leve, adaptativo e flexível, conforme as necessidades do projeto. 
-<p align = "justify">O nível de Portfólio abrange o contexto de mais alto nível com atuação na esfera de negócios, definição de épicos, que indicam valores, tomadas de decisões que direcionarão o projeto como um todo. Alguns artefatos são gerados, como o Product Backlog, Epic Backlog, Documento de Visão.
+<p align = "justify">O SAFE (Scaled Agile Framework) é um framework escalável que utiliza metodologias ágeis. Dividido em três níveis, Portfólio, Programa e Time, tende a ser leve, adaptativo e flexível, diante das necessidades do projeto. 
+<p align = "justify">O nível de Portfólio abrange o contexto de mais alto nível com atuação na esfera de negócios, definição de épicos, que indicam valores e tomadas de decisões que direcionarão o projeto como um todo. Alguns artefatos são gerados, como o Product Backlog, Epic Backlog e Documento de Visão.
 <p align = "justify">O nível de Programa recebe como insumo as decisões de negócio, em especial os épicos definidos no nível de Portfólio. São definidas as features e planejado o Plano de Incremento (PI), que provoca a movimentação e adaptação em torno dos valores entregáveis em cada iteração. Alguns artefatos característicos desse nível são o Program Backlog e Roadmap.
-<p align = "justify">O nível de Time, formado pela equipe de desenvolvimento, geralmente organizado pelo Scrum, recebe do nível de programa as Features definidas para a interação do PI que então são divididas em User Stories e pontuadas pelo time para serem desenvolvidas em um tempo curto, chamado de Sprint. O Product Backlog e Sprint Backlog são artefatos comumente gerado nessa etapa.
-<p align = "justify">A partir de uma análise geral dessas principais atividades, o grupo de Desenho responsável pela elaboração do Ecom-merci, observou a falta de enfoque do SAFE diante das definições arquiteturiais, que costumam ser mais valorizadas em metodologias tradicionais, por exemplo o RUP, o que promove uma reflexão mais cuidadosa e com tendência a ser mais madura dentro da temática. Assim, o Documento de Arquitetura foi adicionado na definição das tarefas a serem seguidas nesse projeto, bem como alguns tópicos, como Diagrama de Classes, Diagrama de Sequências serão descritos no Documento de Visão conforme andamento.
+<p align = "justify">O nível de Time, formado pela equipe de desenvolvimento, geralmente organizado pelo Scrum, recebe do nível de programa as Features definidas para a iteração do PI que então são divididas em User Stories e pontuadas pelo time para serem desenvolvidas em uma iteração de tempo curto, chamada de Sprint. O Product Backlog e Sprint Backlog são artefatos comumente gerados nessa etapa.
+<p align = "justify">A partir de uma análise geral dessas principais atividades, o grupo de Desenho responsável pela elaboração do Ecom-merci, observou a falta de enfoque do SAFE diante das definições arquiteturais, que costumam ser mais valorizadas em metodologias tradicionais, por exemplo o RUP, o que promove uma reflexão mais cuidadosa e com tendência a ser mais madura dentro da temática. Assim, o Documento de Arquitetura foi adicionado na definição das tarefas a serem seguidas nesse projeto, bem como alguns tópicos, como Diagrama de Classes e Diagrama de Sequências, que serão descritos no Documento de Visão conforme andamento.
 A seguir será exibida a modelagem do processo para o desenvolvimento desse projeto voltado para a disciplina de Desenho de Software.
 
 ## Modelagem do Processo
@@ -13,7 +13,8 @@ A seguir será exibida a modelagem do processo para o desenvolvimento desse proj
 
 Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imagem ampliada]( https://camo.githubusercontent.com/8f065ed5168aaa08fad7fa8d7ae8cc0b465ead95/687474703a2f2f692e696d6775722e636f6d2f696163643354492e706e67 "Modelagem do processo")
 
-**Observação:** O subprocesso Gerenciar mudança, representado na Modelagem do Processo com o ícone XXX indica, de acordo com o BPMN 2.0 que é um evento que pode ser ativado em qualquer momento do processo. Vide [BPMN 2.0](http://www.omg.org/spec/BPMN/2.0/)
+> **Observação:**
+> O subprocesso Gerenciar Mudança, representado na Modelagem do Processo com o ícone ![ícone[1]](http://i.imgur.com/Cn4fvXJ.png) indica, de acordo com o BPMN 2.0, que o subprocesso é um evento que pode ser ativado em qualquer momento do processo. Vide [BPMN 2.0](http://www.omg.org/spec/BPMN/2.0/).
 
 ## Descrição das atividades
 
@@ -97,7 +98,7 @@ Para visualizar melhor o subprocesso, acesse a versão ampliada da imagem:
 
 **Artefato de saída:**Artefato atualizado.
 
-Conheça mais sobre o 
+>Conheça mais sobre o 
 [SAFE](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf)
 e o 
 [RUP](https://www.ibm.com/developerworks/rational/library/content/03July/1000/1251/1251_bestpractices_TP026B.pdf)!
