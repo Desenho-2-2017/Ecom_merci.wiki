@@ -23,7 +23,7 @@ ___
 
 ><h3 name="introducao"> 1. Introdução
 
-<p align = "justify">Este artefato apresenta as justificativas para o desenvolvimento da aplicação Web Ecom_merci, auxiliando na compreensão do contexto em que a aplicação está inserida, assim como os objetivos e metas que a equipe da disciplina de Desenho de Software procura alcançar com o desenvolvimento deste sistema. Além destas descrições do sistema serão apresentados esquemas e diagramas que garantem a visibilidade do funcionamento e de certas características do sistema para a equipe, permitindo que os mesmos possam trabalhar de uma maneira produtiva e sincronizada.</p>
+<p align = "justify">Este artefato apresenta as justificativas para o desenvolvimento da aplicação Web Ecom_merci, auxiliando na compreensão do contexto em que a aplicação está inserida, assim como os objetivos e metas que a equipe da disciplina de Desenho de Software procura alcançar com o desenvolvimento deste sistema. Além destas descrições do sistema, serão apresentados esquemas e diagramas que garantem a visibilidade do funcionamento e de certas características do sistema para a equipe, permitindo que os mesmos possam trabalhar de uma maneira produtiva e sincronizada.</p>
 <br>
 
 ><h3 name="visao"> 2. Visão Geral
@@ -86,7 +86,7 @@ Há também o usuário não cadastrado, o qual poderá apenas visualizar os prod
 | Usuário padrão | Usuário primário do sistema   | Cadastro no sistema, atualização de seus dados pessoais, consulta e filtragem de produtos no sistema e gerenciamento de compras de produtos | Clientes e Interessados |
 <br>
 
-><h3 name="TODO"> 6. <Titulo falando do escopo e ect>
+><h3 name="TODO"> 6. Descrição do escopo
 
 ><h4 name="escopo"> 6.1 Escopo
 
@@ -95,7 +95,7 @@ Há também o usuário não cadastrado, o qual poderá apenas visualizar os prod
 <br>
 
 ><h4 name="capacidades"> 6.2 Resumo das Capacidades
- Gestão de usuários, cadastro e gerência de produtos e criação dinâmica de categorias para enquadrar os produtos.
+ <p align = "justify">Gestão de usuários, cadastro e gerência de produtos e criação dinâmica de categorias para enquadrar os produtos.
 Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adquira os produtos desejados.
 <br></br>
 
