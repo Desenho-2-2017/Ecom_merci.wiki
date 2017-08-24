@@ -7,6 +7,7 @@
 * **5. [[Documento de Arquitetura]]** 
 * **6. [[Epics]]** 
 * **7. [[Features]]** 
+* **8. [[Requisitos não funcional]]**
 * **8. [[Diagrama de Fishbone]]**  
 * **9. [[Guia de Estilo - Interface]]**    
 * **10. [[Protótipo]]**  
