@@ -6,31 +6,31 @@
 
 ***
 
-> [**E01FE01 - Manter usuário***](#e01fe01---manter-usuário)
+> [**E01FE01 - Manter usuário**](#E01FE01)
 
-> [**E01FE02 - Manter usuário administrador***](#e01fe02---manter-usuário-administrador)
+> [**E01FE02 - Manter usuário administrador**](#E01FE02)
 
-> [**E02FE01 - Manter produto***](#e02fe01---manter-produto)
+> [**E02FE01 - Manter produto**](#E02FE01)
 
-> [**E02FE02 - Manter categorias***](#e02fe02---manter-categorias)
+> [**E02FE02 - Manter categorias**](#E02FE02)
 
-> [**E03FE01 - Feedback do produto***](#e03fe01---feedback-do-produto)
+> [**E03FE01 - Feedback do produto**](#E03FE01)
 
-> [**E03FE02 - Favoritar Produtos***](#e03fe02---favoritar-produtos)
+> [**E03FE02 - Favoritar Produtos**](#E03FE02)
 
-> [**E03FE03 - Pesquisa de Produtos***](#e03fe03---pesquisa-de-produtos)
+> [**E03FE03 - Pesquisa de Produtos**](#E03FE03)
 
-> [**E04FE01 - Carrinho de compras***](#e04fe01---carrinho-de-compras)
+> [**E04FE01 - Carrinho de compras**](#E04FE01)
 
-> [**E04FE02 - Realizar pagamento***](#e04fe02---realizar-pagamento)
+> [**E04FE02 - Realizar pagamento**](#E04FE02)
 
-> [**E04FE03 - Manter Informações de Pagamento***](#e04fe03---manter-informações-de-pagamento)
+> [**E04FE03 - Manter Informações de Pagamento**](#E04FE03)
 
 >
 
 ***
 
-### E01FE01 - Manter usuário
+<h3 name="E01FE01"> E01FE01 - Manter usuário
 
 [Visualizar Epic 01](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e01---gerenciar-usuario)
 
@@ -40,7 +40,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E01FE02 - Manter usuário administrador
+<h3 name="E01FE02"> E01FE02 - Manter usuário administrador
 
 [Visualizar Epic 01](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e01---gerenciar-usuario)
 
@@ -50,7 +50,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E02FE01 - Manter produto
+<h3 name="E02FE01"> E02FE01 - Manter produto
 
 [Visualizar Epic 02](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e02---administrar-produto)
 
@@ -60,7 +60,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E02FE02 - Manter categorias
+<h3 name="E02FE02"> E02FE02 - Manter categorias
 
 [Visualizar Epic 02](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e02---administrar-produto)
 
@@ -70,7 +70,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E03FE01 - Feedback do produto
+<h3 name="E03FE01"> E03FE01 - Feedback do produto
 
 [Visualizar Epic 03](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e03---escolher-produto)
 
@@ -80,7 +80,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E03FE02 - Favoritar Produtos
+<h3 name="E03FE02"> E03FE02 - Favoritar Produtos
 
 [Visualizar Epic 03](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e03---escolher-produto)
 
@@ -90,7 +90,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E03FE03 - Pesquisa de Produtos
+<h3 name="E03FE03 "> E03FE03 - Pesquisa de Produtos
 
 [Visualizar Epic 03](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e03---escolher-produto)
 
@@ -100,7 +100,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E04FE01 - Carrinho de compras
+<h3 name="E04FE01"> E04FE01 - Carrinho de compras
 
 [Visualizar Epic 04](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e04---realizar-compra)
 
@@ -110,7 +110,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E04FE02 - Realizar pagamento
+<h3 name="E04FE02"> E04FE02 - Realizar pagamento
 
 [Visualizar Epic 04](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e04---realizar-compra)
 
@@ -120,7 +120,7 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-### E04FE03 - Manter Informações de Pagamento
+<h3 name="E04FE03"> E04FE03 - Manter Informações de Pagamento
 
 [Visualizar Epic 04](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e04---realizar-compra)
 
