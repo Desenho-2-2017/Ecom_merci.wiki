@@ -11,7 +11,7 @@ ___
 
 >#### [5. Descrição das Partes Envolvidas](#envolvidos)
 
->#### [6. TODO](#todo)
+>#### [6. Descrição do escopo](#descricaoEscopo)
 >##### [6.1 Escopo](#escopo)
 >##### [6.2 Resumo das capacidades](#capacidades)
 >##### [6.3 Matriz de Features e benefícios](#fab)
@@ -86,7 +86,7 @@ Há também o usuário não cadastrado, o qual poderá apenas visualizar os prod
 | Usuário padrão | Usuário primário do sistema   | Cadastro no sistema, atualização de seus dados pessoais, consulta e filtragem de produtos no sistema e gerenciamento de compras de produtos | Clientes e Interessados |
 <br>
 
-><h3 name="TODO"> 6. Descrição do escopo
+><h3 name="descricaoEscopo"> 6. Descrição do escopo
 
 ><h4 name="escopo"> 6.1 Escopo
 
