@@ -15,7 +15,7 @@
 * **13. [[Elicitação de Requisitos]]**  
 * **14. [[Gerenciamento de Projeto]]**    
 
-## Sprints
+## Iterações
 
 * **[[Iteração 1]]**
 * **[[Iteração 2]]**
