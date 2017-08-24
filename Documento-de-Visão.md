@@ -13,8 +13,8 @@ ___
 
 >#### [6. TODO](#todo)
 >##### [6.1 Escopo](#escopo)
->##### [6. Resumo das capacidades](#capacidades)
->##### [6. Matriz de Features e benefícios](#fab)
+>##### [6.2 Resumo das capacidades](#capacidades)
+>##### [6.3 Matriz de Features e benefícios](#fab)
 
 
 >#### [7. Requisitos não funcionais](#rnf)
