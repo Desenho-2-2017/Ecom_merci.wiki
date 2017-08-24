@@ -9,7 +9,7 @@ A facilidade de fazer uma compra sem a necessidade de se locomover até as lojas
 O projeto [_Ecom_merci_](https://desenho-2-2017.github.io/Ecom_merci/) vem para disponibilizar uma solução de comércio eletrônico para empresas de pequeno porte, que não podem arcar com os custos de aquisição desse tipo de produto.
 
 ## 3. Produto
-<p align = "justify">O produto a ser produzido será uma aplicação WEB voltada para comércio eletrônico que irá contemplar as seguintes funcionalidades básicas:
+O produto a ser produzido será uma aplicação WEB voltada para comércio eletrônico que irá contemplar as seguintes funcionalidades básicas:
 * Gerenciar Usuários
 * Gerenciar Produtos
 * Comprar Produtos
