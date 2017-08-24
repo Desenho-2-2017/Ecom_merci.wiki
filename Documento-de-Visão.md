@@ -113,10 +113,15 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adquira os
 
 |           Feature          | Hipótese de benefício | 
 |           --               |     --                |  
-| Manter Usuários            |    --                 |
-| Manter Produto             |     --                |  
-| Manter Categorias          |     --                | 
-| Manter Carrinho de compras |     --                |   
+| Manter Usuários            | Esta feature irá permitir que o usuário comum possa utilizar todos os recursos da aplicação.                 |
+| Manter Produto             | Para o usuário administrador, a feature irá auxiliar para que consiga gerenciar os produtos na aplicação.  |  
+| Manter Categorias          | Para o usuário administrador, a feature irá ajudar na organização de seus produtos, além de melhorar a apresentação para o usuário. | 
+| Feedback do produto        | Para o usuário, a feature  irá possibilitar que o mesmo dê/leia feedbacks sobre os produtos, ajudando na sua decisão de compras. |
+| Favoritar Produtos         | Para o usuário, a feature irá facilitar o acesso do usuário aos produtos que mais lhe interessam.            |
+| Pesquisar Produtos         | Para o usuário, a feature irá auxiliar a navegação do usuário pelo site.       |
+| Manter Carrinho de compras | Para o usuário, a feature irá auxiliar a gerenciar os produtos escolhidos para a compra.                    |   
+| Pagamento                  | Para o usuário, a feature irá prover maneiras práticas e rápidas de pagamento. |
+| Manter informações de pagamento | Para o usuário administrador, a feature  irá ajudar os usuários em compras futuras                    |
 
 <br>
 
@@ -127,7 +132,7 @@ Em relação ao cliente, permitirá que ele favorite, dê feedbacks e adquira os
 <p align = "justify" >
     O sistema deve oferecer bom desempenho e confiabilidade.
 </p>
-<br></br>
+<br>
 
 * **Que plataformas, padrões, aplicações e assim por diante, ele vai apoiar?**
 
