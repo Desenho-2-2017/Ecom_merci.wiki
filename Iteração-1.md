@@ -29,7 +29,7 @@ O incremento dentro dessas 2 semanas foi caracterizado, em especial, pelo proces
 
 > [Identificação e detalhamento dos Épicos](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics)
 
-> [Identificação de requisitos não Funcionais](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Requisitos-não-funcional)
+> [Identificação de Requisitos Não Funcionais](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Requisitos-Não-Funcionais)
 
 > [Identificação e detalhamento das Features](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Features)
 
