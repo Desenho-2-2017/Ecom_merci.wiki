@@ -79,10 +79,10 @@ Para visualizar melhor a modelagem do processo, acesse a versão ampliada: [Imag
 
 ## Subprocesso Gerenciar Mudança
 
-![GerenciarMudanca](http://i.imgur.com/Jq2NUy4.png)
+![GerenciarMudanca](http://i.imgur.com/t3qY08B.png)
 
 Para visualizar melhor o subprocesso, acesse a versão ampliada da imagem:
-[Imagem ampliada](https://camo.githubusercontent.com/b7eac50a550b92cbaa5183023bed04b3b099a0a8/687474703a2f2f692e696d6775722e636f6d2f4a71324e5579342e706e67 "Gerenciar Mudança")
+[Imagem ampliada](https://camo.githubusercontent.com/90f3f785811b78301e763e39f83ad4c542ddd0c6/687474703a2f2f692e696d6775722e636f6d2f743371593038422e706e67 "Gerenciar Mudança")
 
 ## Descrição das atividades
 
