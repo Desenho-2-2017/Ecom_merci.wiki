@@ -2,7 +2,7 @@
 
 ## 1 Introdução
 ### 1.1 Descrição do projeto
-<p align = "justify">[_Ecom_merci_](https://desenho-2-2017.github.io/Ecom_merci/) é um projeto para construção de um e-commerce adaptável para suprir a necessidade de pequenas lojas que buscam informatizar a venda de seus produtos de maneira rápida e sem complicações.
+[_Ecom_merci_](https://github.com/Desenho-2-2017/Ecom_merci/wiki) é um projeto para construção de um e-commerce adaptável para suprir a necessidade de pequenas lojas que buscam informatizar a venda de seus produtos de maneira rápida e sem complicações.
 
 ## 2. Justificativa
 <p align = "justify">A facilidade de fazer uma compra sem a necessidade de se locomover até as lojas físicas e sair a procura de bons preços tem atraído cada vez mais pessoas para lojas virtuais. A procura crescente por esse serviço fez com que empresas que antes possuíam lojas físicas  buscassem informatizar seu processo de venda. O projeto [_Ecom_merci_](https://desenho-2-2017.github.io/Ecom_merci/) vem para disponibilizar uma solução de comércio eletrônico para empresas de pequeno porte, que não podem arcar com os custos de aquisição desse tipo de produto.
