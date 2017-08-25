@@ -1,7 +1,5 @@
 ## Rastreabilidade
 
-![Rastreabilidade](http://i.imgur.com/hxSAttm.png)
-
 ## Índice
 
 ***
