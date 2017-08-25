@@ -1,7 +1,7 @@
 ## 1. Objetivo 
 ## 2. Estrutura Analítica de Risco
 
-![Diagrama](http://i.imgur.com/J5Sudw7.png)
+![Diagrama](http://i.imgur.com/UqE2ulT.png)
 
 ## 2.1 Descrição dos Itens da Estrutura analítica de Risco
 
