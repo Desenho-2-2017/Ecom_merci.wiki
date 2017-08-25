@@ -46,9 +46,13 @@ Preocupação com segurança foi um problema para vários usuários adentrarem o
 ![](http://i.imgur.com/wdJjCqS.png)
 <p align = "justify" >
 Para qualquer empreendimento de sucesso, é necessário conhecer o seu público alvo. Esta pergunta pode mostrar que a maior parte das pessoas que tem interesse em compras online se encontra na faixa etária entre 20 e 29 anos. Sendo assim, a aplicação deverá ter um enfoque nesta clientela.
-</p><br>
+</p>
+<br><br>
 
 
+## 2. Bibliografia
+
+<br><br>
 
 ## 3. Bibliografia
 #### 1. Project Management Institute. PMBOK 5a Edição. 2013.
