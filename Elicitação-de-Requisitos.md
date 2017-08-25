@@ -39,9 +39,15 @@ Esta pergunta possuía como objetivo definir os principais grupos de produtos pr
 </p><br>
 
 ![](http://i.imgur.com/BGtCLHc.png)
+<p align = "justify" >
+Preocupação com segurança foi um problema para vários usuários adentrarem o nicho das compras online, assim esta pergunta tinha como objetivo saber se este ainda é um problema vigente. Assim, as aplicação deverá remediar ao máximo esta adversidade.
+</p><br>
 
 ![](http://i.imgur.com/wdJjCqS.png)
-</p>
+<p align = "justify" >
+Para qualquer empreendimento de sucesso, é necessário conhecer o seu público alvo. Esta pergunta pode mostrar que a maior parte das pessoas que tem interesse em compras online se encontra na faixa etária entre 20 e 29 anos. Sendo assim, a aplicação deverá ter um enfoque nesta clientela.
+</p><br>
+
 
 
 ## 3. Bibliografia
