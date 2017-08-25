@@ -1,6 +1,7 @@
 ## 1. Objetivo 
 ## 2. Estrutura Analítica de Risco
 ## 2.1 Descrição dos Itens da Estrutura analítica de Risco
+![Diagrama](http://i.imgur.com/J5Sudw7.png)
 ### 2.1.1 Técnico
 ### 2.1.2 Projeto
 ### 2.1.3 Organização 
