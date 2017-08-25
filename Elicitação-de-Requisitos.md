@@ -6,7 +6,8 @@ Os componentes do plano de gerenciamento dos requisitos podem incluir:
 Estrutura de rastreabilidade que reflita que atributos dos requisitos serão capturados na matriz de rastreabilidade, como os requisitos serão rastreadas.[1]
 Também foi definido neste documento, as técnicas de elicitação que serão usadas no projeto.
 Com base teórica no PMBOK e no framework SAFe, foi definido que o gerenciamento de requisitos será feito a partir da rastreabilidade vertical de requisitos e da definição de atributos de requisitos.
-## Rastreabilidade de requisitos
+
+## 1.1 Rastreabilidade de requisitos
 <p align="justify" >
 
 Rastreabilidade pode ser definida como a técnica utilizada para prover relacionamento entre requisitos, arquitetura e implementação final do sistema.[2]
@@ -15,23 +16,23 @@ A estratégia de rastreabilidade de requisitos tem início no nível de portfól
 ![Rastreabilidade](http://i.imgur.com/4bK6Tbf.png)
 
 
-## 1.1. Estrutura dos Requisitos
-### 1.1.1. Épicos
+## 1.2. Estrutura dos Requisitos
+### 1.2.1. Épicos
 A tabela a seguir fornece como modelo de declaração de valor épico que pode ser usado para capturar, organizar e comunicar informações-chave sobre o épico.[6]
 
 ![Épicos](http://i.imgur.com/S8sWY1I.png)
 
-### 1.1.2. Features
+### 1.2.2. Features
 As Features serão descritas usando a matriz Feature x Benefício [5]
 
 ![Features](http://i.imgur.com/cmFhdAc.png)
 
-### 1.1.3. Histórias de usuário
+### 1.2.3. Histórias de usuário
 Estórias de usuário, tem como interesse o usuário e não o sistema. Para isso, a forma de expressão recomendada é a “voz de usuário” que é definida como:[4]
 
 ![Histórias](http://i.imgur.com/kOyLwrd.png)
 
-## 1.2 Identificador dos requisitos
+## 1.3 Identificador dos requisitos
 A função do identificador é auxiliar na rastreabilidade dos requisitos. Ele irá explicitar a qual outro requisito ele pertence, por exemplo a relação de uma Feature e um Épico
 
 ![Identificador](http://i.imgur.com/MOAeYGz.png)
