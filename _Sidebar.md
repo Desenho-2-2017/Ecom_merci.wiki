@@ -28,8 +28,6 @@
 
 **13. [[Elicitação de Requisitos]]**
 
-**14. [[Gerenciamento de Projeto]]**
-
 ## Iterações
 
 * **[[Iteração 1]]**
