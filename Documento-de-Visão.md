@@ -61,7 +61,7 @@ Para explicar melhor a proposta da nossa aplicação e esclarecer possíveis que
 
 <br>
 
-#### Diagrama de Fishbones
+#### Diagrama de Fishbone
 
 ![fishbones](http://i.imgur.com/RwDVu0T.png)
 
