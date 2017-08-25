@@ -1,3 +1,7 @@
+# Tipos de requisitos não funcionais
+
+![Tipos de requisitos não funcionais](http://i.imgur.com/Mo5g7k1.png)
+
 # Requisitos de produtos
 
 ### Requisitos de usabilidade
