@@ -1,5 +1,3 @@
-# Plano de Gerenciamento de Escopo
-
 ## 1 Introdução
 ### 1.1 Descrição do projeto
 [_Ecom_merci_](https://github.com/Desenho-2-2017/Ecom_merci/wiki) é um projeto para construção de um e-commerce adaptável para suprir a necessidade de pequenas lojas que buscam informatizar a venda de seus produtos de maneira rápida e sem complicações.
