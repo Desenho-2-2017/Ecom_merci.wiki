@@ -124,7 +124,7 @@ Em relação ao cliente, permitirá que ele pesquise produtos, escolha-os, favor
 <p align = "justify">
 Requisitos não funcionais, ou requisitos de qualidade, são responsáveis por assegurar como o sistema está realizando suas funcionalidades.
 Descrevem atributos do sistema como segurança, confiabilidade, manutenibilidade, escalabilidade e usabilidade. Podem conter também restrições no design do sistema. São associados a todos os níveis do projeto, e este deve ser sempre revisado para assegurar que estes requisitos sejam cumpridos.
-Os requisitos especificados podem ser encontrados [[aqui|Requisitos não Funcionais]]
+Os requisitos especificados podem ser encontrados [[aqui|Requisitos não Funcionais]].
 </p>
 
 <br>
