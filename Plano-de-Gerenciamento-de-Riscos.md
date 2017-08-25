@@ -1,6 +1,6 @@
 # 1. Objetivo 
 
-A importância de um bom planejamento está atrelada a identificação precoce de eventos, ameaças e também oportunidades que eventualmente poderão surgir e impactar o projeto. Os impactos podem atingir custos, escopo, tempo e qualidade. 
+<p align = "justify">A importância de um bom planejamento está atrelada a identificação precoce de eventos, ameaças e também oportunidades que eventualmente poderão surgir e impactar o projeto. Os impactos podem atingir custos, escopo, tempo e qualidade. 
 
 # 2. Estrutura Analítica de Risco
 
@@ -31,13 +31,19 @@ A importância de um bom planejamento está atrelada a identificação precoce d
 
 # 3. Matriz de Probabilidade X Impacto 
 
-A matriz abaixo utiliza a combinação dos eixos X (Impacto) e Y (Probabilidade) que auxiliam na priorização dos riscos de acordo com sua significância. 
+<p align = "justify">A matriz abaixo utiliza a combinação dos eixos X (Impacto) e Y (Probabilidade) que auxiliam na priorização dos riscos de acordo com sua significância. 
 
 ![Matriz](http://i.imgur.com/vhkZyJH.png)
 
-# 4. Matrizes de Impacto.
+# 4. Matrizes de Impacto
 ## 4.1 Matriz de impacto de risco Técnico 
-## 4.2 Matriz de impacto de riscos Organizacionais 
-## 4.3 Matriz de impacto de riscos Gerenciamento do projeto
-## 4.4 Matriz de impacto de riscos Externo
+![Riscos técnicos](http://i.imgur.com/AYmCdZj.png)
 
+## 4.2 Matriz de impacto de riscos Organizacionais 
+![Riscos organizacionais](http://i.imgur.com/Hqjdvw9.png)
+
+## 4.3 Matriz de impacto de riscos Gerenciamento do projeto
+![Riscos de Gerenciamento do Projeto](http://i.imgur.com/0ZKTQ5F.png)
+
+## 4.4 Matriz de impacto de riscos Externo
+![Riscos externos](http://i.imgur.com/OPHq4Km.png)
