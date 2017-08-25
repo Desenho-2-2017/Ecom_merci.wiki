@@ -28,12 +28,12 @@
 
 **13. [[Elicitação de Requisitos]]**
 
-## Iterações
-
-* **[[Iteração 1]]**
-* **[[Iteração 2]]**
-
 ## Gerenciamento de Projeto
 * **[[Acompanhamento do Projeto]]**
 * **[[Plano de Gerenciamento de Riscos]]**
 * **[[Plano de Gerenciamento de Escopo]]**
+
+## Iterações
+
+* **[[Iteração 1]]**
+* **[[Iteração 2]]**
