@@ -13,7 +13,7 @@
 * Requisitos - Riscos relacionados aos requisitos levantados e ao escopo definido. Exemplo: Rastreabilidade.
 * Domínio Tecnológico da Equipe - Riscos relacionado ao grau de conhecimento e homogeneidade de domínio da tecnologia entre o grupo. 
 
-### 2.1.2 Organizacionais
+### 2.1.2 Organizacional
 
 * Recursos -  Riscos relacionados aos recursos humanos, financeiros e humanos envolvidos no projeto.
 * Priorização - Riscos relacionados a priorização de atividades e funcionalidades a serem desenvolvidas.
@@ -36,13 +36,13 @@
 ![Matriz](http://i.imgur.com/vhkZyJH.png)
 
 # 4. Matrizes de Impacto
-## 4.1 Matriz de impacto de risco Técnico 
+## 4.1 Matriz de impacto de riscos Técnicos 
 ![Riscos técnicos](http://i.imgur.com/AYmCdZj.png)
 
 ## 4.2 Matriz de impacto de riscos Organizacionais 
 ![Riscos organizacionais](http://i.imgur.com/Hqjdvw9.png)
 
-## 4.3 Matriz de impacto de riscos Gerenciamento do projeto
+## 4.3 Matriz de impacto de riscos no Gerenciamento do projeto
 ![Riscos de Gerenciamento do Projeto](http://i.imgur.com/0ZKTQ5F.png)
 
 ## 4.4 Matriz de impacto de riscos Externo
