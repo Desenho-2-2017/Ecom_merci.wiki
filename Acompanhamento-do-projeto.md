@@ -9,4 +9,4 @@ O Burndown é um tipo de representação em gráfico que compara a quantidade de
 O Velocity é um indicativo que facilita a percepção do andamento do projeto associado à quantidade de pontos de User Stories concluídos por Sprint. Dessa maneira a equipe pode identificar as falhas e assim aprimorar o desempenho no decorrer das próximas Sprints. 
 
 # Quadro de conhecimento
-O Quadro de conhecimento exibe o nível de confiança referente ao conhecimento de cada membro do time diante das ferramentas utilizadas no projeto. Dessa forma, conforme necessidade, podem ser implementadas medidas de incentivo à disseminação de conhecimento e capacitação entre os membros do time.
+O Quadro de conhecimento exibe o nível de confiança referente ao conhecimento de cada membro do time diante das ferramentas utilizadas no projeto. Dessa forma, conforme necessidade, podem ser implementadas medidas de incentivo à disseminação de conhecimento e capacitação entre os membros do time. Acesso ao nosso [quadro de conhecimento aqui!](https://docs.google.com/spreadsheets/d/149leY6uvyVZCLzl9AR3VT6YVBpxAgCAfUaL6yqRhNIY/edit#gid=0)
