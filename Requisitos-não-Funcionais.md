@@ -12,7 +12,7 @@
 |---|---|
 |RNF04| Apenas usuários administradores devem possuir acesso à camada de administração do sistema.
 |RNF05| A senha do usuário deverá ser gravada/trafegada utilizando-se o algoritmo SHA-1 para criptografia.|
-|RNF06| O sistema somente poderá exibir os 4 primeiros dígitos de cartões de crédito salvos previamente na conta do usuário.|
+|RNF06| As únicas informações que o sistema poderá exibir à respeito de cartões de crédito salvos previamente na conta do usuário são os últimos 4 dígitos, a data de validade e a operadora.|
 
 ### Requisitos de portabilidade
 |**Requisito**|**Requisitos de portabilidade**|
