@@ -1,5 +1,6 @@
 # Cronograma & Kanban
 [[/images/CronogramaPC1.png|Cronograma PC01]]
+[Imagem Expandida](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/CronogramaPC1.png)
 O gerenciamento do cronograma foi desenvolvido a partir das atividades do projeto com o apoio do software Trello o [Quadro de Atividades](https://trello.com/b/4UWYTMhE/desenho).
 As tarefas relacionadas ao projeto são adicionadas ao kanban, ferramenta que permite a gerência do andamento das atividades. Foi definido entre os membros da equipe a auto atribuição da tarefa.
 
