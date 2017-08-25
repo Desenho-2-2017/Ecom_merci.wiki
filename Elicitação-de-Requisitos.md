@@ -36,6 +36,7 @@ Estórias de usuário, tem como interesse o usuário e não o sistema. Para isso
 A função do identificador é auxiliar na rastreabilidade dos requisitos. Ele irá explicitar a qual outro requisito ele pertence, por exemplo a relação de uma Feature e um Épico
 
 ![Identificador](http://i.imgur.com/MOAeYGz.png)
+<br><br><br>
 
 # 2. Elicitação de Requisitos
 
@@ -89,9 +90,35 @@ Para qualquer empreendimento de sucesso, é necessário conhecer o seu público 
 <br><br>
 
 
-## 2. Bibliografia
+## 2.1. Engenharia Reversa
+<p align = "justify" >
+A Engenharia Reversa é uma atividade que trabalha com um produto existente (um software, uma peça mecânica, uma placa de computador, etc.) tentando entender como este produto funciona, o que ele faz exatamente e como ele se comporta em todas as circunstâncias. A engenharia reversa de software consiste em analisar um determinado sistema para criar representações do próprio em um nível mais alto de abstração coletando suas Features.
+No âmbito do projeto, foram utilizados vários e-commerces famosos (tais como Best Buy, Nike, Ali Express, Alibab, Apple e ect). O processo para identificar as features ocorreu de maneira similar em todos, consistindo em alguns passos:
+</p>
 
+> - Como usuário não cadastrado, explorar o máximo de funções do site (navegação, pesquisa, informações do produto).
+> - Cadastrar-se.
+> - Como usuário cadastrado, explorar as demais funcionalidade apresentadas (caso existissem).
+> - Simular a procura de um produto específico e sua compra.
+
+<p align = "justify" >
+Desta maneira, pudemos constatar as funcionalidade mais e menos interessantes para o perfil da nossa aplicação. Após este período de análise, foi feita uma reunião em grupo para decidir quais desta funcionalidades seriam realmente adicionadas ao escopo do nosso projeto.
+Como resultado, pudemos obter os [[épicos|Epics]] e as [[features|Features]].
+</p>
 <br><br>
 
 ## 3. Bibliografia
-#### 1. Project Management Institute. PMBOK 5a Edição. 2013.
+#### [1] Project Management Institute. PMBOK 5a Edição. 2013.
+
+#### [2] Edwards, M. & Howell, S., “A methodology for system requirements specification and traceability for large real-time complex systems”, technical report, U.S. Naval Surface Warfare Center-Dahlgren Division, Dahlgren, Va., 1991.
+
+#### [3](Pohl e Rupp (2011))
+
+#### [4] SAFe - http://www.scaledagileframework.com/story
+
+#### [5] SAFe - http://www.scaledagileframework.com/features-and-capabilities/
+#### [6] SAFe - http://www.scaledagileframework.com/epic/
+
+
+#### [7] Engenharia Reversa - http://www2.ic.uff.br/~otton/graduacao/informaticaI/apresentacoes/eng_reversa.pdf
+
