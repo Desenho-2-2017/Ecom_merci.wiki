@@ -15,14 +15,14 @@
 * **[[Epics]]** :green_heart: 
 * **[[Features]]** :blue_heart: 
 * **[[Requisitos não Funcionais]]** :+1: 
+* **[[Roadmap]]** :world_map:
 
 **Design**
 
 * **[[Guia de Estilo - Interface]]** :computer: 
 * **[[Protótipo]]**  :robot: 
 * **[[Rich Picture]]** :framed_picture: 
-* **[[Roadmap]]** :world_map:  
-
+  
 **Gerenciamento de Projeto**
 
 * **[[Acompanhamento do Projeto]]** :bookmark: 
