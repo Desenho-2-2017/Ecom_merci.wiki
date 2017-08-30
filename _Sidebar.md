@@ -21,12 +21,13 @@
 * **[[Guia de Estilo - Interface]]** :computer: 
 * **[[Protótipo]]**  :robot: 
 * **[[Rich Picture]]** :framed_picture: 
+* **[[Roadmap]]** :world_map:  
 
 **Gerenciamento de Projeto**
 
 * **[[Acompanhamento do Projeto]]** :bookmark: 
 * **[[Plano de Gerenciamento de Riscos]]** :bomb: 
-* **[[Plano de Gerenciamento de Escopo]]** :world_map: 
+* **[[Plano de Gerenciamento de Escopo]]** :page_facing_up:  
 
 **Boas práticas de programação**
 
