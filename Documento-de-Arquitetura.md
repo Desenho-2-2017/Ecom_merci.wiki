@@ -40,16 +40,26 @@ Este documento está estruturado da seguinte forma:
 
 # 2. Representação da Arquitetura
 
+<p align = "justify">
+
 # 3. Metas e Restrições de Arquitetura 
+
+<p align = "justify">
 
 # 4 . Visão Lógica
 
+<p align = "justify">
+
 * **Diagrama de Pacotes**
-* **Diagrama de sequências**
+* **Diagrama de Sequências**
 
 ## 4.1 Visão Geral 
 
+<p align = "justify">
+
 # 5. Visão de Implementação
+
+<p align = "justify">
 
 * **Diagrama de Classes**
 
