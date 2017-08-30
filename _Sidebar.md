@@ -1,14 +1,13 @@
 ### Ecom_merci Wiki! :shopping_cart: 
 
-* **[[Home]]** :house: 
-
-
+* **[[Home]]** :house:  
+----
 **Documentação** :page_facing_up: 
 
 * **[[Documento de Visão]]** 
 * **[[Documento de Arquitetura]]**  
 * **[[Modelagem do Processo]]**  
-
+----
 **Engenharia de Requisitos** :white_check_mark: 
 
 * **[[Elicitação de Requisitos]]** 
@@ -16,24 +15,24 @@
 * **[[Features]]** 
 * **[[Requisitos não Funcionais]]**  
 * **[[Roadmap]]** 
-
+-----
 **Design** :paintbrush: 
 
 * **[[Guia de Estilo - Interface]]**  
 * **[[Protótipo]]**   
 * **[[Rich Picture]]** 
-  
+-----  
 **Gerenciamento de Projeto** :boom: 
 
 * **[[Acompanhamento do Projeto]]**  
 * **[[Plano de Gerenciamento de Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
-
+-----
 **Código** :woman_technologist:
 
 * **[[Guia de estilo - Código]]**  
 
-
+-----
 ## Iterações
 
 * **[[Iteração 1]]**
