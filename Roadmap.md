@@ -1,4 +1,4 @@
-![Imgur](http://i.imgur.com/t5abolC.png)
+![Roadmap](http://i.imgur.com/yn4pDkS.png?1)
 ## PI 1 - Cadastro e Login de Usuários
 
 * _Início: 01/09_    
