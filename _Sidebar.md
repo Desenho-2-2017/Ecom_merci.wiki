@@ -1,37 +1,37 @@
 # Ecom_merci Wiki!
 
-**1. [[Home]]**
+* **[[Home]]**
 
-**2. [[Documento de Visão]]**  
 
-**3. [[Modelagem do Processo]]**
+**Documentação**
 
-**4. [[Quadro 5W2H]]**  
+* **[[Documento de Visão]]** 
+* **[[Documento de Arquitetura]]**  
+* **[[Modelagem do Processo]]** 
 
-**5. [[Documento de Arquitetura]]** 
+**Engenharia de Requisitos**
 
-**6. [[Epics]]** 
+* **[[Elicitação de Requisitos]]**
+* **[[Epics]]** 
+* **[[Features]]** 
+* **[[Requisitos não Funcionais]]**
 
-**7. [[Features]]** 
+**Design**
 
-**8. [[Requisitos não Funcionais]]**
+* **[[Guia de Estilo - Interface]]**  
+* **[[Protótipo]]**  
+* **[[Rich Picture]]**
 
-**8. [[Diagrama de Fishbone]]**  
+**Gerenciamento de Projeto**
 
-**9. [[Guia de Estilo - Interface]]**
-    
-**10. [[Protótipo]]**  
-
-**11. [[Rich Picture]]**
-
-**12. [[Guia de estilo - Código]]**  
-
-**13. [[Elicitação de Requisitos]]**
-
-## Gerenciamento de Projeto
 * **[[Acompanhamento do Projeto]]**
 * **[[Plano de Gerenciamento de Riscos]]**
 * **[[Plano de Gerenciamento de Escopo]]**
+
+**Boas práticas de programação**
+
+* **[[Guia de estilo - Código]]**  
+* **[[Elicitação de Requisitos]]**
 
 ## Iterações
 
