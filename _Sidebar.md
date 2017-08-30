@@ -1,37 +1,37 @@
-# Ecom_merci Wiki!
+### Ecom_merci Wiki! :shopping_cart: 
 
-* **[[Home]]**
+* **[[Home]]** :house: 
 
 
 **Documentação**
 
-* **[[Documento de Visão]]** 
-* **[[Documento de Arquitetura]]**  
-* **[[Modelagem do Processo]]** 
+* **[[Documento de Visão]]** :eye: 
+* **[[Documento de Arquitetura]]** :triangular_ruler:  
+* **[[Modelagem do Processo]]** :leftwards_arrow_with_hook: 
 
 **Engenharia de Requisitos**
 
-* **[[Elicitação de Requisitos]]**
-* **[[Epics]]** 
-* **[[Features]]** 
-* **[[Requisitos não Funcionais]]**
+* **[[Elicitação de Requisitos]]** :label: 
+* **[[Epics]]** :green_heart: 
+* **[[Features]]** :blue_heart: 
+* **[[Requisitos não Funcionais]]** :+1: 
 
 **Design**
 
-* **[[Guia de Estilo - Interface]]**  
-* **[[Protótipo]]**  
-* **[[Rich Picture]]**
+* **[[Guia de Estilo - Interface]]** :computer: 
+* **[[Protótipo]]**  :robot: 
+* **[[Rich Picture]]** :framed_picture: 
 
 **Gerenciamento de Projeto**
 
-* **[[Acompanhamento do Projeto]]**
-* **[[Plano de Gerenciamento de Riscos]]**
-* **[[Plano de Gerenciamento de Escopo]]**
+* **[[Acompanhamento do Projeto]]** :bookmark: 
+* **[[Plano de Gerenciamento de Riscos]]** :bomb: 
+* **[[Plano de Gerenciamento de Escopo]]** :world_map: 
 
 **Boas práticas de programação**
 
-* **[[Guia de estilo - Código]]**  
-* **[[Elicitação de Requisitos]]**
+* **[[Guia de estilo - Código]]** :woman_technologist: 
+
 
 ## Iterações
 
