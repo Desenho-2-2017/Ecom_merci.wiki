@@ -26,7 +26,7 @@
 ## PI 3 - Pagamento de compras
 
 * _Início: 19/10_    
-* Término: 19/11_    
+* _Término: 19/11_    
 -----
 
 #### E04F01 - Manter carrinho de compras
