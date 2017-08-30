@@ -15,7 +15,7 @@
 |**Requisito**|**Requisitos de confiabilidade**|
 |---|---|
 |RNF04| Apenas usuários administradores devem possuir acesso à camada de administração do sistema.
-|RNF05| A senha do usuário deverá ser gravada/trafegada utilizando-se o algoritmo SHA-1 para criptografia.|
+|RNF05| A senha do usuário será gravada/trafegada utilizando-se o algoritmo  PBKDF2 com uma hash SHA256.|
 |RNF06| As únicas informações que o sistema poderá exibir à respeito de cartões de crédito salvos previamente na conta do usuário são os últimos 4 dígitos, a data de validade e a operadora.|
 
 ### Requisitos de portabilidade
@@ -26,16 +26,23 @@
 
 # Requisitos organizacionais
 
+### Requisitos de entrega
+|**Requisito**|**Requisitos de Implementação**|
+|---|---|
+|RNF08|O desenvolvimento do sistema deverá ser feito de maneira incremental com os PI’s seguindo a fundamentação do SAFe.   |
+|RNF09|Os entregáveis relacionados à arquitetura do sistema e ao nível gerencial de equipe deverão ser elaborados de acordo com as datas estimadas no Kanban do projeto.|
+|RNF10|A priorização das features para cada entrega de incremento do produto deverá ser feita com a estimativa e critérios de aceitação recomendados pelo SAFe.|
+
 ### Requisitos de implementação
 |**Requisito**|**Requisitos de implementação**|
 |---|---|
-|RNF08| O sistema será desenvolvido utilizando a linguagem Python sob o framework Django.|
-|RNF09| Todas as variáveis de entrada terão “vazio”, ou equivalentes, como valor default.|
+|RNF11| O sistema será desenvolvido utilizando a linguagem Python sob o framework Django.|
+|RNF12| Todas as variáveis de entrada terão “vazio”, ou equivalentes, como valor default.|
 
 ### Requisitos padrões
 |**Requisito**|**Requisitos padrões**|
 |---|---|
-|RNF10|O sistema será desenvolvido utilizando o paradigma de programação orientado a objetos.|
+|RNF13|O sistema será desenvolvido utilizando o paradigma de programação orientado a objetos.|
 
 
 # Requisitos externos
@@ -43,12 +50,13 @@
 ### Requisitos éticos
 |**Requisito**|**Requisitos éticos**|
 |---|---|
-|RNF11|O sistema não apresentará aos usuários quaisquer dados de caráter privativo, tais como informações pessoais de outros usuários.|
+|RNF14|O sistema deverá se comunicar com o banco de dados SQLite 3.|
+|RNF15|O sistema não apresentará aos usuários quaisquer dados de caráter privativo, tais como informações pessoais de outros usuários.|
 
 ### Requisitos legais
 |**Requisito**|**Requisitos legais**|
 |---|---|
-|RNF12|O sistema deverá atender às normas legais no que se refere à comercialização online de produtos.|
+|RNF16|O sistema deverá atender às normas legais no que se refere à comercialização online de produtos.|
 
 
 
