@@ -1,22 +1,25 @@
 
-# Introdução
+# 1. Introdução
 
-
-
-## Finalidade
+## 1.1 Finalidade
 
 <p align = "justify">A finalidade do Documento de Arquitetura é definir um modelo arquitetural a ser aplicado no desenvolvimento de software. Tal documento serve para estabelecer decisões significativas do ponto de vista da arquitetura tomadas a respeito do projeto.
 
-## Escopo
+## 1.2 Escopo
 
 <p align = "justify">Este Documento de Arquitetura explica detalhadamente o modelo de arquitetura utilizado no desenvolvimento do software Ecom_merci. A implementação das estórias de usuário do sistema a ser desenvolvido fará uso dessa arquitetura.
 
-## Referências
+## 1.3 Definições, Acrônimos e Abreviações
+
+<p align = "justify"> [[Glossário]]
+
+
+## 1.4 Referências
 
 |**ID**|**Artefato**|**Versão**|**Nome do documento**|
 | :---: | --- | --- | --- |
-|REF01|Documento de visão|1.0|[Documento de Visão](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Documento-de-Vis%C3%A3o)|
-|REF02|Glossário|1.0|[Glossário]()|
+|REF01|Documento de visão|1.0|[[Documento de Visão]]|
+|REF02|Glossário|1.0|[[Glossário]]|
 
 Materiais consultados para a realização do documento:
 
@@ -25,15 +28,17 @@ Materiais consultados para a realização do documento:
 |REF03| | |
 |REF04| | | | 
 
-## Visão Geral
+## 1.5 Visão Geral
 
-* Introdução
-* Representação da Arquitetura
-* Metas e Restrições de Arquitetura
-* Visão Lógica
+Este documento está estruturado da seguinte forma:
+
+* Introdução - Seção que visa a contextualização e visão geral do documento.
+* Representação da Arquitetura - Esta seção descreve a arquitetura de software utilizada na implementação do sistema e como ela é representada.
+* Metas e Restrições de Arquitetura - Esta seção descreve os objetivos cujo impacto é significativo e também agrupa as restrições aplicáveis.
+* Visão Lógica - Seção que descreve as classes mais significativas na arquitetura com apoio dos diagramas de sequência e pacotes para ilustrar os relacionamentos entre as classes, pacotes e camadas. 
+* Visão de implementação - Essa seção descreve a estrutura geral do modelo de implementação apoiada pelo diagrama de classes que provê uma perspectiva visual de como as classes devem ser estruturadas.
 
 # Representação da Arquitetura
-
 
 
 # Metas e Restrições de Arquitetura
