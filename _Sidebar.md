@@ -3,35 +3,35 @@
 * **[[Home]]** :house: 
 
 
-**Documentação**
+**Documentação** :page_facing_up: 
 
-* **[[Documento de Visão]]** :eye: 
-* **[[Documento de Arquitetura]]** :triangular_ruler:  
-* **[[Modelagem do Processo]]** :leftwards_arrow_with_hook: 
+* **[[Documento de Visão]]** 
+* **[[Documento de Arquitetura]]**  
+* **[[Modelagem do Processo]]**  
 
-**Engenharia de Requisitos**
+**Engenharia de Requisitos** :white_check_mark: 
 
-* **[[Elicitação de Requisitos]]** :label: 
-* **[[Epics]]** :green_heart: 
-* **[[Features]]** :blue_heart: 
-* **[[Requisitos não Funcionais]]** :+1: 
-* **[[Roadmap]]** :world_map:
+* **[[Elicitação de Requisitos]]** 
+* **[[Epics]]**  
+* **[[Features]]** 
+* **[[Requisitos não Funcionais]]**  
+* **[[Roadmap]]** 
 
-**Design**
+**Design** :paintbrush: 
 
-* **[[Guia de Estilo - Interface]]** :computer: 
-* **[[Protótipo]]**  :robot: 
-* **[[Rich Picture]]** :framed_picture: 
+* **[[Guia de Estilo - Interface]]**  
+* **[[Protótipo]]**   
+* **[[Rich Picture]]** 
   
-**Gerenciamento de Projeto**
+**Gerenciamento de Projeto** :boom: 
 
-* **[[Acompanhamento do Projeto]]** :bookmark: 
-* **[[Plano de Gerenciamento de Riscos]]** :bomb: 
-* **[[Plano de Gerenciamento de Escopo]]** :page_facing_up:  
+* **[[Acompanhamento do Projeto]]**  
+* **[[Plano de Gerenciamento de Riscos]]**  
+* **[[Plano de Gerenciamento de Escopo]]**  
 
-**Boas práticas de programação**
+**Boas práticas de programação** :woman_technologist:
 
-* **[[Guia de estilo - Código]]** :woman_technologist: 
+* **[[Guia de estilo - Código]]**  
 
 
 ## Iterações
