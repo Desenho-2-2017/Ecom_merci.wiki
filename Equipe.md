@@ -1,4 +1,4 @@
-# Equipe
+
 >
 
 |  | Nome                  | E-mail                     | Github              |  
