@@ -38,18 +38,18 @@ Este documento está estruturado da seguinte forma:
 * <p align = "justify">Visão Lógica - Seção que descreve as classes mais significativas na arquitetura com apoio dos diagramas de sequência e pacotes para ilustrar os relacionamentos entre as classes, pacotes e camadas. 
 * <p align = "justify">Visão de implementação - Essa seção descreve a estrutura geral do modelo de implementação apoiada pelo diagrama de classes que provê uma perspectiva visual de como as classes devem ser estruturadas.
 
-# Representação da Arquitetura
+# 2. Representação da Arquitetura
 
+# 3. Metas e Restrições de Arquitetura 
 
-# Metas e Restrições de Arquitetura
- 
+# 4 . Visão Lógica
 
-# Visão Lógica
+* **Diagrama de Pacotes**
+* **Diagrama de sequências**
 
-## Visão Geral 
+## 4.1 Visão Geral 
 
-# Visão de Implementação
-
+# 5. Visão de Implementação
 
 * **Diagrama de Classes**
 
