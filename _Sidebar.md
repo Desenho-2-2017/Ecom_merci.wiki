@@ -29,7 +29,7 @@
 * **[[Plano de Gerenciamento de Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
 
-**Boas práticas de programação** :woman_technologist:
+**Código** :woman_technologist:
 
 * **[[Guia de estilo - Código]]**  
 
