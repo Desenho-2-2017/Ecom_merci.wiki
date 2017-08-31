@@ -39,7 +39,7 @@ Este documento está estruturado da seguinte forma:
 * <p align = "justify">Visão de implementação - Essa seção descreve a estrutura geral do modelo de implementação apoiada pelo diagrama de classes que provê uma perspectiva visual de como as classes devem ser estruturadas.
 
 # 2. Representação da Arquitetura
-
+[[/images/mvt.png|Representação MVT]]
 <p align = "justify">
 
 # 3. Metas e Restrições de Arquitetura 
@@ -50,8 +50,26 @@ Este documento está estruturado da seguinte forma:
 
 <p align = "justify">
 
-* **Diagrama de Pacotes**
-* **Diagrama de Sequências**
+### **Diagrama de Pacotes**
+### **Diagrama de Sequências**
+
+* **Diagrama de Manter Usuário Administrador**
+[[/images/manterUsuarioAdministrador.png|Manter usuário administrador]]
+
+* **Diagrama de Manter Usuário**
+[[/images/manterUsuario.png|Manter usuário]]
+
+* **Diagrama de Manter Categoria**
+[[/images/manterCategorias.png|Manter categoria]]
+
+* **Diagrama de Manter Produtor**
+[[/images/manterProduto.png|Manter produto]]
+
+* **Diagrama de Pesquisar Produto
+[[/images/pesquisaProduto.png|Pesquisar produto]]
+
+* **Diagrama de Realizar Compra**
+[[/images/realizarCompra.png|Realizar compra]]
 
 ## 4.1 Visão Geral 
 
