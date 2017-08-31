@@ -81,3 +81,6 @@ Este documento está estruturado da seguinte forma:
 
 * **Diagrama de Classes**
 
+* **Diagrama de Bancos de Dados**
+
+
