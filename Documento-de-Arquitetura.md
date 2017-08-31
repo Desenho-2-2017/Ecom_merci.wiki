@@ -82,5 +82,6 @@ Este documento está estruturado da seguinte forma:
 * **Diagrama de Classes**
 
 * **Diagrama de Bancos de Dados**
+![BD](http://imgur.com/a/TC2Dc)
 
 
