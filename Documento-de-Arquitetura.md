@@ -84,4 +84,6 @@ Este documento está estruturado da seguinte forma:
 * **Diagrama de Bancos de Dados**
 ![BD](http://i.imgur.com/KIj0VQN.jpg)
 
+Para uma melhor visualização acesse: [Diagrama de Banco de Dados](http://i.imgur.com/KIj0VQN.jpg)
+
 
