@@ -67,10 +67,10 @@ Este documento está estruturado da seguinte forma:
 * **Diagrama de Manter Categoria**
 [[/images/manterCategorias.png|Manter categoria]]
 
-* **Diagrama de Manter Produtor**
+* **Diagrama de Manter Produto**
 [[/images/manterProduto.png|Manter produto]]
 
-* **Diagrama de Pesquisar Produto
+* **Diagrama de Pesquisar Produto**
 [[/images/pesquisaProduto.png|Pesquisar produto]]
 
 * **Diagrama de Realizar Compra**
