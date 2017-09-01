@@ -44,7 +44,12 @@ Este documento está estruturado da seguinte forma:
 
 # 3. Metas e Restrições de Arquitetura 
 
-<p align = "justify">
+<p align = "justify">A arquitetura adotada para esse projeto possui algumas características:
+
+* Padrão MVT (Model View Template), utilizada pelo framework Django
+* PostgreeSQL como banco de dados relacional
+* Modularidade: o código deve ter baixo acoplamento e alta modularidade
+* Manutenibilidade: o código deve ser reutilizável  
 
 # 4 . Visão Lógica
 
