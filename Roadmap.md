@@ -41,14 +41,14 @@ Termino das Sprints: 19/11
 Termino Projeto: 24/11
 
 PI 1
-Sprint 1: 01/09 - 16/09 (Sprint Dupla)
-Sprint 2: 17/09 - 24/09 
+* Sprint 1: 01/09 - 16/09 (Sprint Dupla)
+* Sprint 2: 17/09 - 24/09 
 
 PI 2
-Sprint 3: 25/09 - 02/10 
-Sprint 4: 03/10 - 18/10 (Sprint Dupla)
+* Sprint 3: 25/09 - 02/10 
+* Sprint 4: 03/10 - 18/10 (Sprint Dupla)
 
 PI 3
-Sprint 5: 19/10 - 26/10
-Sprint 6: 27/10 - 11/11 (Sprint Dupla)
-Sprint 7: 12/11 - 19/11
+* Sprint 5: 19/10 - 26/10
+* Sprint 6: 27/10 - 11/11 (Sprint Dupla)
+* Sprint 7: 12/11 - 19/11
