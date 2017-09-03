@@ -47,8 +47,8 @@ Este documento está estruturado da seguinte forma:
 <p align = "justify">A arquitetura adotada para esse projeto possui algumas características:
 
 * Padrão MVT (Model View Template), utilizada pelo framework Django
-* Framework Django com Python3
-* PostgreeSQL como banco de dados relacional
+* Framework Django 1.11.4 com Python3
+* Sqlite como banco de dados relacional, uma vez que, durante a disciplina, o projeto não será executado em produção.
 * Modularidade: o código deve ter baixo acoplamento e alta modularidade
 * Manutenibilidade: o código deve ser reutilizável  
 
