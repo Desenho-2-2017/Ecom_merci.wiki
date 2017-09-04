@@ -53,33 +53,33 @@ Este documento está estruturado da seguinte forma:
 
 [[/images/diagrama_pacotes.png|Diagrama de pacotes]]
 
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/diagrama_pacotes.png) o digrama de pacotes exibido acima em tamanho ampliado.
+[Visualize o digrama de pacotes exibido acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/diagrama_pacotes.png).
 
 ### **Diagrama de Sequências**
 
 * **Diagrama de Manter Usuário Administrador**
 [[/images/manterUsuarioAdministrador.png|Manter usuário administrador]]
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterUsuarioAdministrador.png) o diagrama acima em tamanho ampliado.
+[Visualize o diagrama acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterUsuarioAdministrador.png).
 
 * **Diagrama de Manter Usuário**
 [[/images/manterUsuario.png|Manter usuário]]
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterUsuario.png) o diagrama acima em tamanho aumentado.
+[Visualize o diagrama acima em tamanho aumentado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterUsuario.png).
 
 * **Diagrama de Manter Categoria**
 [[/images/manterCategorias.png|Manter categoria]]
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterCategorias.png) o diagrama acima em tamanho ampliado.
+[Visualize o diagrama acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterCategorias.png).
 
 * **Diagrama de Manter Produto**
 [[/images/manterProduto.png|Manter produto]]
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterProduto.png) o diagrama acima ampliado.
+[Visualize o diagrama acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterProduto.png).
 
 * **Diagrama de Pesquisar Produto**
 [[/images/pesquisaProduto.png|Pesquisar produto]]
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/pesquisaProduto.png) o diagrama acima ampliado.
+[Visualize o diagrama acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/pesquisaProduto.png).
 
 * **Diagrama de Realizar Compra**
 [[/images/realizarCompra.png|Realizar compra]]
-[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/realizarCompra.png) o diagrama acima ampliado.
+[Visualize o diagrama acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/realizarCompra.png).
 
 ## 4.1 Visão Geral 
 
