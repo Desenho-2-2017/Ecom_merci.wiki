@@ -57,6 +57,11 @@ Este documento está estruturado da seguinte forma:
 <p align = "justify">
 
 ### **Diagrama de Pacotes**
+
+[[/images/diagrama_pacotes.png|Diagrama de pacotes]]
+
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/diagrama_pacotes.png) o digrama de pacotes exibido acima em tamanho ampliado.
+
 ### **Diagrama de Sequências**
 
 * **Diagrama de Manter Usuário Administrador**
