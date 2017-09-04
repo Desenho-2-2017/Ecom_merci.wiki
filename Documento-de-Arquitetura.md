@@ -21,13 +21,6 @@
 |REF01|Documento de visão|1.0|[[Documento de Visão]]|
 |REF02|Glossário|1.0|[[Glossário]]|
 
-Materiais consultados para a realização do documento:
-
-|**ID**|**Nome**|**Data**|**Disponível em**|
-| :---: | --- | --- | --- |
-|REF03| | |
-|REF04| | | | 
-
 ## 1.5 Visão Geral
 
 Este documento está estruturado da seguinte forma:
