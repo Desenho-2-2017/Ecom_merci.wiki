@@ -90,7 +90,9 @@ Este documento está estruturado da seguinte forma:
 <p align = "justify">
 
 * **Diagrama de Classes**
+[[/images/diagrama_de_classes.png|Diagrama de Classes]]
 
+[Imagem Expandida](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/diagrama_de_classes.png)
 * **Diagrama de Bancos de Dados**
 ![BD](http://i.imgur.com/KIj0VQN.jpg)
 
