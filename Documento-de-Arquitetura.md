@@ -66,21 +66,27 @@ Este documento está estruturado da seguinte forma:
 
 * **Diagrama de Manter Usuário Administrador**
 [[/images/manterUsuarioAdministrador.png|Manter usuário administrador]]
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterUsuarioAdministrador.png) o diagrama acima em tamanho ampliado.
 
 * **Diagrama de Manter Usuário**
 [[/images/manterUsuario.png|Manter usuário]]
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterUsuario.png) o diagrama acima em tamanho aumentado.
 
 * **Diagrama de Manter Categoria**
 [[/images/manterCategorias.png|Manter categoria]]
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterCategorias.png) o diagrama acima em tamanho ampliado.
 
 * **Diagrama de Manter Produto**
 [[/images/manterProduto.png|Manter produto]]
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/manterProduto.png) o diagrama acima ampliado.
 
 * **Diagrama de Pesquisar Produto**
 [[/images/pesquisaProduto.png|Pesquisar produto]]
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/pesquisaProduto.png) o diagrama acima ampliado.
 
 * **Diagrama de Realizar Compra**
 [[/images/realizarCompra.png|Realizar compra]]
+[Visualize](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/realizarCompra.png) o diagrama acima ampliado.
 
 ## 4.1 Visão Geral 
 
