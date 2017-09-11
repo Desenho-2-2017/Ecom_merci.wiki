@@ -11,7 +11,7 @@
 
 ## Dívidas técnicas
 
-* [texto]
+* Ausência de dívidas técnicas 
 
 ## Sprint Backlog (x pontos)
 
