@@ -2,7 +2,7 @@
 
 ### Duração
 
-**2 semanas:** 
+**2 semanas:** 01/09 - 16/09
 
 ### Papéis
 
