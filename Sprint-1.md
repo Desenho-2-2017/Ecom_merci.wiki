@@ -1,5 +1,3 @@
-# Sprint 1
-
 ## Especificação
 
 ### Duração
