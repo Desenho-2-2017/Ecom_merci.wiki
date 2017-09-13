@@ -13,13 +13,13 @@
 
 * Ausência de dívidas técnicas 
 
-## Sprint Backlog (12 pontos)
+## Sprint Backlog (16 pontos)
 
-* **E01FE01US01** - (**Pontuação:** 2) 
+* **E01FE01US01** - (**Pontuação:** 4) 
 
 [Eu como usuario desejo poder me cadastrar] 
 
-* **E01FE01US02** - (**Pontuação:** 2) 
+* **E01FE01US02** - (**Pontuação:** 4) 
 
 [Eu como usuario desejo atualizar meu cadastro] 
 
