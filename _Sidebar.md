@@ -21,7 +21,7 @@
 * **[[Guia de Estilo - Interface]]**  
 * **[[Protótipo]]**   
 * **[[Rich Picture]]** 
-* **[[I*]]**
+* **[[IStar]]**
 -----  
 **Gerenciamento de Projeto** :boom: 
 
