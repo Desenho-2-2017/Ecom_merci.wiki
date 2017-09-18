@@ -52,3 +52,14 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 ## Burndown
 ![Burndown Chart](https://i.imgur.com/gkoKxzG.png)
 
+<br>
+
+## Restrospectiva e Observações
+
+| Pontos à melhorar |
+|       --          |
+| Comunicação entre a equipe                       |
+| Organização do Kanban e Issues                   |
+| Priorização das Features e US mais relevantes    |
+| Melhor documentação do backlog do produto        |
+| Aplicação dos padrões de projeto                 |
