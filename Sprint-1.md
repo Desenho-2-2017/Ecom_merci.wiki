@@ -11,7 +11,8 @@
 
 ## Dívidas técnicas
 
-* Ausência de dívidas técnicas 
+* **E01FE02US01**
+* **E01FE02US02**
 
 ## Sprint Backlog (16 pontos)
 
@@ -49,6 +50,5 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 > [Diagrama SIG]()
  
 ## Burndown
+![Burndown Chart](https://i.imgur.com/gkoKxzG.png)
 
-
-## 
