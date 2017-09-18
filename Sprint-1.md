@@ -44,6 +44,11 @@
 O incremento dessas 2 semanas pode ser caracterizado pela evolução da documentação pendente do segundo ponto de controle, implementação das novas features e criação dos artefatos e diagramas listados à seguir:
 </p>
 
--TODO-
+> [Diagrama IStar](https://github.com/Desenho-2-2017/Ecom_merci/wiki/IStar)
+
+> [Diagrama SIG]()
  
 ## Burndown
+
+
+## 
