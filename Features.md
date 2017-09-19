@@ -12,6 +12,8 @@
 
 > [**E02FE02 - Manter categorias**](#E02FE02)
 
+> [**E02FE03 - Autenticação de usuário**](#E02FE03)
+
 > [**E03FE01 - Feedback do produto**](#E03FE01)
 
 > [**E03FE02 - Favoritar Produtos**](#E03FE02)
@@ -65,6 +67,14 @@
 |**Feature**|**Beneficio**|
 |---|---|
 |Essa feature vai prover ao administrador a possibilidade de criar, deletar, atualizar, visualizar e também pesquisar categorias, inclusive marcas,  dos produtos.|Para o usuário administrador a feature (E02FE02) irá ajudar na organização de seus produtos, além de melhorar a apresentação para o usuário.|
+
+<h3 name="E02FE03"> E02FE03 - Autenticação de usuário
+
+[Visualizar Epic 02](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Epics#e02---administrar-produto)
+
+|**Feature**|**Beneficio**|
+|---|---|
+|Essa feature vai prover aos usuários a possibilidade de efetuar login, logoff e recuperação de senha.|Para os usuários a feature (E02FE03) irá ajudar na organização de seus produtos, permitir que o usuário possa ter acesso a funcionalidades extras.|
 
 [Clique aqui para voltar ao índice](#Índice)
 
