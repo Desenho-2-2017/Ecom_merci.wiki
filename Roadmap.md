@@ -35,10 +35,11 @@
 #### E04F04 - Visualizar histórico de compras
 
 ## Planejamento de Sprints
-Inicio do projeto: 14/08
-Inicio das Sprints: 01/09
-Termino das Sprints: 19/11
-Termino Projeto: 24/11
+
+Inicio do projeto: 14/08  
+Inicio das Sprints: 01/09  
+Termino das Sprints: 19/11  
+Termino Projeto: 24/11  
 
 PI 1
 * Sprint 1: 01/09 - 16/09 (Sprint Dupla)
