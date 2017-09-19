@@ -9,7 +9,7 @@
 
 #### E01F01 - Manter usuário
 #### E01F02 - Manter usuário administrador
-#### E02F01 - Efetuar login
+#### E01F03 - Autenticação de usuário 
 
 
 ## PI 2 - Cadastro e Busca de Produtos
@@ -19,9 +19,9 @@
 -----
 
 
-#### E03F01 - Manter categoria
-#### E03F02 - Manter produto
-#### E03F03 - Relizar busca
+#### E02F01 - Manter categoria
+#### E02F02 - Manter produto
+#### E02F03 - Relizar busca
 
 ## PI 3 - Pagamento de compras
 
@@ -29,10 +29,10 @@
 * _Término: 19/11_    
 -----
 
-#### E04F01 - Manter carrinho de compras
-#### E04F02 - Manter cartão de crédito
-#### E04F03 - Efetivar compra
-#### E04F04 - Visualizar histórico de compras
+#### E03F01 - Manter carrinho de compras
+#### E03F02 - Manter cartão de crédito
+#### E03F03 - Efetivar compra
+#### E03F04 - Visualizar histórico de compras
 
 ## Planejamento de Sprints
 
