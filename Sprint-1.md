@@ -47,7 +47,7 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 
 > [Diagrama IStar](https://github.com/Desenho-2-2017/Ecom_merci/wiki/IStar)
 
-> [Diagrama SIG]()
+> [Diagrama SIG](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Requisitos-n%C3%A3o-Funcionais)
  
 ## Burndown
 ![Burndown Chart](https://i.imgur.com/gkoKxzG.png)
