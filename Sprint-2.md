@@ -20,11 +20,33 @@
 
 [Eu como usuario desejo atualizar meu cadastro] 
 
+* **E01FE03US02** - (**Pontuação:**)
+
+[Eu como usuário, desejo recuperar minha senha através do meu email]
+
+* **E01FE03US01** - (**Pontuação:**)
+
+[Eu como usuário, desejo me conectar e desconectar da aplicação]
+
+* **E01FE02US02** - (**Pontuação:**)
+
+[Eu como administrador do sistema desejo excluir usuário administrador]
+
+* **E01FE03US01** - (**Pontuação:**)
+
+[Eu como usuário, desejo me conectar e desconectar da aplicação]
+
+* ** ** - (**Pontuação:**)
+
+[Eu como administrador do sistema desejo criar um usuário administrador]
+
 
 ## Incremento
 <p align="justify">
-O incremento dessas 2 semanas pode ser caracterizado pela evolução da documentação pendente do segundo ponto de controle, implementação das novas features e criação dos artefatos e diagramas listados à seguir:
+O incremento dessas 2 semanas pode ser caracterizado pela evolução da documentação pendente do terceiro ponto de controle, onde o foco principal são os , implementação das novas features e criação dos artefatos e diagramas listados à seguir:
 </p>
+
+> [NFR](https://github.com/Desenho-2-2017/Ecom_merci/wiki/NFR)
 
 
 ## Burndown
@@ -35,4 +57,3 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 | Pontos à melhorar |
 |       --          |
 |                   |
-
