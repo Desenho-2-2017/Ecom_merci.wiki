@@ -59,6 +59,6 @@
 |RNF16|O sistema deverá atender às normas legais no que se refere à comercialização online de produtos.|
 
 
-### NFR
-![NFR](https://i.imgur.com/NCmcJM2.png)
+### SIG (Softgoal Interdependency Graph)
+![SIG](https://i.imgur.com/NCmcJM2.png)
 
