@@ -11,34 +11,24 @@
 
 ## Dívidas técnicas
 
-* **E01FE02US01**
-* **E01FE02US02**
 
-## Sprint Backlog ()
+## Sprint Backlog (16 pontos)
 
-* **E00FE00US00** - (**Pontuação:** ) 
-
-[Eu como usuario desejo atualizar meu cadastro] 
-
-* **E01FE03US02** - (**Pontuação:**)
+* **E01FE03US02** - (**Pontuação: 8**)
 
 [Eu como usuário, desejo recuperar minha senha através do meu email]
 
-* **E01FE03US01** - (**Pontuação:**)
+* **E01FE03US01** - (**Pontuação: 5**)
 
 [Eu como usuário, desejo me conectar e desconectar da aplicação]
 
-* **E01FE02US02** - (**Pontuação:**)
+* **E01FE02US01** - (**Pontuação:** 2) 
+
+[Eu como administrador do sistema desejo criar um usuario administrador]
+
+* **E01FE02US02** - (**Pontuação: 1**)
 
 [Eu como administrador do sistema desejo excluir usuário administrador]
-
-* **E01FE03US01** - (**Pontuação:**)
-
-[Eu como usuário, desejo me conectar e desconectar da aplicação]
-
-* ** ** - (**Pontuação:**)
-
-[Eu como administrador do sistema desejo criar um usuário administrador]
 
 
 ## Incremento
@@ -48,12 +38,13 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 
 > [NFR](https://github.com/Desenho-2-2017/Ecom_merci/wiki/NFR)
 
-
 ## Burndown
-
+![Burndown Chart](https://i.imgur.com/D9Bx1vR.png)
 
 ## Restrospectiva e Observações
 
 | Pontos à melhorar |
 |       --          |
-|                   |
+| Comunicação entre a equipe                       |
+| Melhor documentação do backlog do produto        |
+| Aplicação dos padrões de projeto                 |
