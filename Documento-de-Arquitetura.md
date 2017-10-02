@@ -89,12 +89,11 @@ Este documento está estruturado da seguinte forma:
 
 <p align = "justify">
 
-* **Diagrama de Classes**
+<p name="diagramadeclasse">* **Diagrama de Classes**
 ![Imgur](https://i.imgur.com/7dOITxn.png)
 [Imagem Ampliada](https://i.imgur.com/7dOITxn.png)
 <br><br>
 
-2017/Ecom_merci/images/diagrama_de_classes.png)
 * **Diagrama de Bancos de Dados**
 ![BD](http://i.imgur.com/KIj0VQN.jpg)
 
