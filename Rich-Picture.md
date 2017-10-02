@@ -13,3 +13,9 @@ A segunda versão foi feita dado a necessidades de identificar o fluxo do proces
 
 ![Rich Picture V2](https://i.imgur.com/EKhwluI.jpg)
 [Ampliar imagem](https://i.imgur.com/EKhwluI.jpg)
+
+
+<h2> Referência </h2>
+<p align = "justify">
+Rich Picture. Open System. Disponível em: <http://systems.open.ac.uk/materials/T552/pages/rich/richAppendix.html>. Acesso em: 01 out. 2017.
+</p>
