@@ -10,3 +10,11 @@
 |Command| O padrão command foi aplicado através da utilização do componente HttpRequest do próprio Django, que encapsula um request em um objeto, sendo aplicado em todas as class based views da aplicação e evidenciado na view de users.  | Class based views de products e users |Quando é feita uma requisição de uma página, o django cria um objeto do tipo HttpRequest que contém os metadados sobre a requisição, carregando em seguida a view apropriada passando o HttpRequest como argumento inicial para a função da view. Cada view é responsável por retornar um objeto HttpResponse.|
 |a|s|s|s|
 |a|s|s|s|
+
+## Exemplos de Implementação de GoFs (Diagramas) 
+
+### Command  
+![](https://i.imgur.com/72mw8gR.jpg)
+
+### Template Method
+![](https://i.imgur.com/MVYt1cp.jpg?1)
