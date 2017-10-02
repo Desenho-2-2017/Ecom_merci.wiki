@@ -5,6 +5,7 @@ Padões GRASP são princípios baseados em vários conceitos trazidos de Orienta
 # Criador
 
 É um modelo de domínio, é focado na abstração do problema e não em suas funcionalidades. Este padrão é focado em mostrar os relacionamentos entre os componentes de forma abstrata. Abaixo podemos observar este modelo abaixo:
+<br>
 
 ![Imgur](https://i.imgur.com/NN3W6rm.jpg)
 [Imagem ampliada](https://i.imgur.com/NN3W6rm.jpg)
@@ -12,6 +13,7 @@ Padões GRASP são princípios baseados em vários conceitos trazidos de Orienta
 <br><br>
 # Especialista
 O foco deste modelo é mostrar como as classes se relacionam. Foi pensado para que houvesse o maior desacoplamento possível entre as classes.
+<br><br>
 ![Imgur](https://i.imgur.com/SMxGyaL.jpg)
 [Imgur](https://i.imgur.com/SMxGyaL.jpg)
 
