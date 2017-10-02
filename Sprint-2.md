@@ -11,6 +11,7 @@
 
 ## Dívidas técnicas
 
+* **E01FE03US02**
 
 ## Sprint Backlog (16 pontos)
 
@@ -39,7 +40,7 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 > [NFR](https://github.com/Desenho-2-2017/Ecom_merci/wiki/NFR)
 
 ## Burndown
-![Burndown Chart](https://i.imgur.com/D9Bx1vR.png)
+![Burndown Chart](https://i.imgur.com/mmoiX6I.png)
 
 ## Restrospectiva e Observações
 
