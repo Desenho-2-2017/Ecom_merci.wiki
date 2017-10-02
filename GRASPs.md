@@ -17,6 +17,8 @@ O foco deste modelo é mostrar como as classes se relacionam. Foi pensado para q
 ![Imgur](https://i.imgur.com/SMxGyaL.jpg)
 [Imgur](https://i.imgur.com/SMxGyaL.jpg)
 
+<br><br>
+Vale ressaltar que tais diagramas foram utilizados como base para a composição do [Diagrama de Classes](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Documento-de-Arquitetura/) do projeto.
 
 <br><br><br>
 ## Referências
