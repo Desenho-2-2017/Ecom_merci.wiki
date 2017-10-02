@@ -89,7 +89,7 @@ Este documento está estruturado da seguinte forma:
 
 <p align = "justify">
 
-<p name="diagramadeclasse">* **Diagrama de Classes**
+* **Diagrama de Classes**
 ![Imgur](https://i.imgur.com/7dOITxn.png)
 [Imagem Ampliada](https://i.imgur.com/7dOITxn.png)
 <br><br>
