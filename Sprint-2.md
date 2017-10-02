@@ -39,6 +39,10 @@ O incremento dessas 2 semanas pode ser caracterizado pela evolução da document
 
 > [NFR](https://github.com/Desenho-2-2017/Ecom_merci/wiki/NFR)
 
+> [GOFs](https://github.com/Desenho-2-2017/Ecom_merci/wiki/GOFs)
+
+> [GRASPs](https://github.com/Desenho-2-2017/Ecom_merci/wiki/GRASPs)
+
 ## Burndown
 ![Burndown Chart](https://i.imgur.com/mmoiX6I.png)
 
