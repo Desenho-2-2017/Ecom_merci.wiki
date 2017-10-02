@@ -14,5 +14,9 @@
 ### Command  
 ![](https://i.imgur.com/72mw8gR.jpg)
 
+[Imagem ampliada](https://camo.githubusercontent.com/93648d067cd9161c61d7a1141cec41ea1037fa72/68747470733a2f2f692e696d6775722e636f6d2f37326d773867522e6a7067)
+
 ### Template Method
 ![](https://i.imgur.com/MVYt1cp.jpg?1)
+
+[Imagem ampliada](https://camo.githubusercontent.com/aefa1f5d96e97c536e42ef803e4087207b1aec3d/68747470733a2f2f692e696d6775722e636f6d2f4d5659743163702e6a70673f31)
