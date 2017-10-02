@@ -48,3 +48,4 @@
 ## Padrões de Projeto
 
 * **[[GOFs]]**
+* **[[GRASPs]]**
