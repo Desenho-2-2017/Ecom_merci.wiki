@@ -17,5 +17,5 @@ A segunda versão foi feita dado a necessidades de identificar o fluxo do proces
 
 <h2> Referência </h2>
 <p align = "justify">
-Rich Picture. Open System. Disponível em: <http://systems.open.ac.uk/materials/T552/pages/rich/richAppendix.html>. Acesso em: 01 out. 2017.
+Rich Picture. Open System. Disponível em: << http://systems.open.ac.uk/materials/T552/pages/rich/richAppendi.html >>. Acesso em: 01 out. 2017.
 </p>
