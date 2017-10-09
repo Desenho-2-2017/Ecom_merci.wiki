@@ -37,8 +37,6 @@
 O incremento dessas 2 semanas pode ser caracterizado pela evolução da documentação pendente do terceiro ponto de controle, onde o foco principal são os , implementação das novas features e criação dos artefatos e diagramas listados à seguir:
 </p>
 
-> [NFR](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Requisitos-não-Funcionais#NFR)
-
 > [GOFs](https://github.com/Desenho-2-2017/Ecom_merci/wiki/GOFs)
 
 > [GRASPs](https://github.com/Desenho-2-2017/Ecom_merci/wiki/GRASPs)
