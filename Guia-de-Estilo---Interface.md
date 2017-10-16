@@ -59,6 +59,8 @@ A paleta de cores a seguir deve ser respeitada no desenvolvimento da interface. 
 
 A ferramenta ColorA11y, extenção do navegador Google Chrome, deve ser utilizada para avaliar se a página possui bom contraste. Pode-se acessá-la por meio do atalho Ctrl + Shift + I (Inspecionar) e com a extensão devidamente instalada será possível selecioná-la como ferramenta de inspeção.
 
+A proporção de contraste varia de 1 a 21 (muitas vezes escrito como 1:1 para 21:1), onde números crescentes significam maior contraste. As cores escolhidas por nossa paleta de cores, preto e branco, possuem o maior contraste possível.
+
 Exemplo:
 
 ![Contraste](https://i.imgur.com/nu49Rvx.png?1)
