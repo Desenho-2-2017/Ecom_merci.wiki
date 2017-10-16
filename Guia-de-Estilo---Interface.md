@@ -57,6 +57,12 @@ A paleta de cores a seguir deve ser respeitada no desenvolvimento da interface. 
 
 ![Paleta de cores](https://i.imgur.com/q4XAAde.jpg?1)
 
+A ferramenta ColorA11y, extenção do navegador Google Chrome, deve ser utilizada para avaliar se a página possui bom contraste. Pode-se acessá-la por meio do atalho Ctrl + Shift + I (Inspecionar) e com a extensão devidamente instalada será possível selecioná-la como ferramenta de inspeção.
+
+Exemplo:
+
+![Contraste](https://i.imgur.com/nu49Rvx.png?1)
+
 ### 3.5 Animações
 
 As animações devem proporcionar dinamismo a página, sem poluí-la. 
