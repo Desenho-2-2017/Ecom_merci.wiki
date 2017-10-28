@@ -18,8 +18,9 @@
 ----
 **Framework e Reutilização**
 
-* **[[Django Rest Framework]]**
 * **[[Especificação]]**
+* **[[Django Rest Framework]]**
+* **[[Serialização de dados]]**
 * **[[Features e Recursos]]**
 * **[[Níveis de Reutilização]]**
 -----
