@@ -18,6 +18,7 @@
 ----
 **Framework e Reutilização**
 
+* **[[Django Rest Framework]]**
 * **[[Especificação]]**
 -----
 **Design** :paintbrush: 
