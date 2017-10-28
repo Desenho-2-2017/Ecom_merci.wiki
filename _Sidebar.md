@@ -14,7 +14,11 @@
 * **[[Epics]]**  
 * **[[Features]]** 
 * **[[Requisitos não Funcionais]]**  
-* **[[Roadmap]]** 
+* **[[Roadmap]]**
+----
+**Framework e Reutilização**
+
+* **[[Especificação]]**
 -----
 **Design** :paintbrush: 
 
