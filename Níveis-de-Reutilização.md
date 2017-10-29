@@ -26,6 +26,7 @@ TODO
 
 ![Rest Cli](https://i.imgur.com/fnzb5Na.jpg)
 
+* Através da utilização desse arquitetura permite a construção de Web Services manuteníveis e escaláveis, que são características de grande importância devido ao fato do Ecom_merci se tratar de um framework de Infra estrutura.
 * 
 
 <br>
