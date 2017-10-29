@@ -25,7 +25,7 @@ Com a utilização das diversas ferramentas oferecidas pelo Framework Django Res
 
 <h3 name="Justificativa">2.1 Justificativa
 
-A principal vantagem da utilização de um framework Caixa preta para este projeto é a fácil reutilização de certas funcionalidades e comportamentos. Com a utilização das _mixing classes_ do Django Rest será possível reescrever as views do projeto com menos código, através da composição dos serviços classificados como necessários, permitindo desse modo o consumo de programação pronta, assim como nos fundamentos de um framework Caixa preta. A utilização de componentes _frozen spots_ fixos em toda e qualquer instanciação do framework também garantem sua classificação como Black Box e está documentada em tópicos posteriores. As aplicações que utilizarem o framework poderão escolher sob demanda os serviços apresentados pelo mesmo.
+A principal vantagem da utilização de um framework Caixa preta para este projeto é a fácil reutilização de certas funcionalidades e comportamentos. Com a utilização das _mixing classes_ do Django Rest será possível reescrever as views do projeto com menos código, através da composição dos serviços classificados como necessários, permitindo desse modo o consumo de programação pronta, assim como nos fundamentos de um framework Caixa preta. A utilização de componentes _frozen spots_ fixos em toda e qualquer instanciação do framework também garantem sua classificação como Black Box e está documentada em tópicos posteriores. As aplicações que utilizarem o framework poderão escolher sob demanda os serviços apresentados pelo mesmo e ele proverá objetos prontos para o uso, sem que sejam necessários conhecimentos sobre próprio framework para utilização.
 
 <br>
 
