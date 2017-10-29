@@ -18,7 +18,7 @@ Seguindo o planejamento realizado desde as primeiras atividades da análise de d
 
 <h2 name="Tipo">2.Tipo de Framework
 
-Com a utilização das diversas ferramentas oferecidas pelo Framework Django Rest e pelo modo que a aplicação foi desenvolvida inicialmente o framework Ecom_merci pode ser classificado como um framework black box. Com a utilização do framework será possível escrever as novas API views à partir das Class based views do Ecom_merci, garantindo desse modo a reutilização de funcionalidade comum.
+Com a utilização das diversas ferramentas oferecidas pelo Framework Django Rest assim como o modo que a aplicação foi projetada e desenvolvida inicialmente, é possível classificar o framework Ecom_merci como _Black Box_ ou Caixa Preta. O Django Rest permite escrever as novas API views à partir das Class based views do Ecom_merci, garantindo desse modo a reutilização de funcionalidade comum.
 
 <br>
 
