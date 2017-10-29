@@ -13,6 +13,24 @@ Com o reaproveitamento dos requisitos foram reduzidos os tempos de desenvolvimen
 * Autenticação
 
 TODO
+
+<br>
+
+## Serviço
+
+* O framework Ecom_merci possui uma das formas comuns de reutilização, que é a arquitetura REST service. A utilização do Django Rest fornece diversas vantagens como as políticas de autenticação, [serialização de dados]() e customização, além das principais vantagens de comunicação interna fornecidas por essa arquitetura. A imagem abaixo é uma abstração desse serviço e da comunicação HTTP realizada, onde apenas o comportamento dos componentes é tratado sem imposição de restrições de formato para as mensagens enviadas.
+
+![Rest Framework](https://i.imgur.com/IdLD5L8.jpg)
+
+* Com o serviço REST é possível adotar qualquer tipo para as mensagens de acordo com a necessidade, garantindo a flexibilidade.
+
+![Rest Cli](https://i.imgur.com/fnzb5Na.jpg)
+
+* 
+
+<br>
+
+
 <br>
 
 ## Referências
