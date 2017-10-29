@@ -8,7 +8,6 @@
 > [3. Desenvolvimento do Framework](#Desenvolvimento)<br>  
 > [4. Spots do Framework](#Spots)<br>  
 > [5. Padrões de Projeto do Framework](#Padroes)<br>   
-> [6. Reutilização](#Reutilizacao)<br> 
 <br>
 
 <h2 name="Introducao">1.Introdução  
@@ -48,9 +47,6 @@ Após a especificação inicial do framework, foi identificado que sua principal
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
 <br>
-
-
-<h2 name="Reutilizacao">6.Reutilização
 
 
 ## Referências
