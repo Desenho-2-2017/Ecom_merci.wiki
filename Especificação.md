@@ -1,13 +1,14 @@
 ## Sumário
 <br>
 
-> [1. Introdução](#Introducao)  
-> [2. Tipo de Framework](#Tipo)  
-> [2.1 Justificativa do Framework adotado](#Justificativa)  
-> [3. Desenvolvimento do Framework](#Desenvolvimento)  
-> [4. Spots do Framework](#Spots)  
-> [5. Padrões de Projeto do Framework](#Padroes)  
-> [6. Reutilização](#Reutilizacao)  
+> [1. Introdução](#Introducao)<br>  
+> [2. Tipo de Framework](#Tipo)<br>  
+> [2.1 Justificativa do Framework adotado](#Justificativa)<br> 
+> [2.2 Uso do Framework](#Utilizacao)<br><br> 
+> [3. Desenvolvimento do Framework](#Desenvolvimento)<br>  
+> [4. Spots do Framework](#Spots)<br>  
+> [5. Padrões de Projeto do Framework](#Padroes)<br>   
+> [6. Reutilização](#Reutilizacao)<br> 
 <br>
 
 <h2 name="Introducao">1.Introdução  
@@ -28,6 +29,12 @@ A principal vantagem da utilização de um framework Caixa preta para este proje
 
 <br>
 
+<h3 name="Utilizacao">2.2 Uso do Framework
+
+O framework Ecom_merci foi pensado e projetado como uma aplicação que pudesse fornecer os fundamentos básicos necessários para a criação de serviços web que atendessem às necessidades de clientes buscando informatizar o processo de compra e venda online. Embora inicialmente idealizado como uma aplicação voltada para um contexto específico de produtos esportivos, os requisitos foram reaproveitados e especificados de uma forma mais genérica permitindo a identificação de features mais comuns entre os diversos tipos de _E-commerce_ existentes. 
+Após a especificação inicial do framework, foi identificado que sua principal aplicação seria para o suporte do desenvolvimento de aplicações web de e-commerce, sendo classificado como um framework de Infra estrutura que pudesse fornecer as ferramentas, funcionalidades e componentes para serem aproveitados pelas organizações.
+
+<br>
 
 <h2 name="Desenvolvimento">3.Desenvolvimento do Framework
 
