@@ -34,7 +34,7 @@
 **Gerenciamento de Projeto** :boom: 
 
 * **[[Acompanhamento do Projeto]]** 
-* ** [[Atas de Reunião]]** 
+* **[[Atas de Reunião]]** 
 * **[[Plano de Gerenciamento de Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
 -----
