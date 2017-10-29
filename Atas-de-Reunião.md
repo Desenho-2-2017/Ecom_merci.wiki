@@ -1,5 +1,6 @@
-A atas estão disponíveis e armazenadas na ferramenta online Evernote. Essa aplicação está também disponível via aplicativo mobile. 
-Para visualizar as atas basta clicar nos links abaixo.
+![Evernote - Atas de Reunião ](https://blogassets.evernote.com/wp-content/uploads/2016/12/Evernote-Logo-1200-640x334.png)  
+
+A atas estão disponíveis e armazenadas na ferramenta online Evernote para livre conferência por meio dos links abaixo. Essa aplicação está também disponível via aplicativo mobile. 
 
 <br>
 
