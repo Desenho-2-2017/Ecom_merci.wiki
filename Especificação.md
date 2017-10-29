@@ -3,8 +3,8 @@
 
 > [1. Introdução](#Introducao)<br>  
 > [2. Tipo de Framework](#Tipo)<br>  
-> [2.1 Justificativa do Framework adotado](#Justificativa)<br> 
-> [2.2 Uso do Framework](#Utilizacao)<br><br> 
+> [2.1 Justificativa do Framework adotado](#Justificativa)<br>
+> [2.2 Uso do Framework](#Utilizacao)<br><br>
 > [3. Desenvolvimento do Framework](#Desenvolvimento)<br>  
 > [4. Spots do Framework](#Spots)<br>  
 > [5. Padrões de Projeto do Framework](#Padroes)<br>   
@@ -12,8 +12,8 @@
 
 <h2 name="Introducao">1.Introdução  
 
-Seguindo o planejamento realizado desde as primeiras atividades da análise de domínio e requisitos, o projeto estará sendo especificado como um Framework, viabilizado através da criação de uma API REST com o framework [Django Rest](). Devido a natureza da aplicação Ecom_merci como um web service de e-commerce adaptável para diferentes contextos foi possível enquadrar diversas de suas funcionalidades atuais (e futuras features planejadas) como soluções para conjuntos de problemas comuns à construção de aplicações na área que busca informatizar o setor de vendas. Nos tópicos seguintes serão abordadas a justificativa para o tipo de Framework adotado, suas particularidades, [níveis de reutilização](), desenvolvimento e utilidades.
-  
+Seguindo o planejamento realizado desde as primeiras atividades de análise de domínio e requisitos, o projeto estará sendo especificado como um Framework, viabilizado através da criação de uma API REST com o framework [Django Rest](). Devido a natureza da aplicação Ecom_merci como um web service de e-commerce adaptável para diferentes contextos foi possível enquadrar diversas de suas funcionalidades atuais (e futuras features planejadas) como soluções para conjuntos de problemas comuns à construção de aplicações na área que busca informatizar o setor de vendas. Nos tópicos seguintes serão abordadas a justificativa para o tipo de Framework adotado, suas particularidades, [níveis de reutilização](), desenvolvimento e utilidades.
+
 <br>
 
 <h2 name="Tipo">2.Tipo de Framework
@@ -30,7 +30,7 @@ A principal vantagem da utilização de um framework Caixa preta para este proje
 
 <h3 name="Utilizacao">2.2 Uso do Framework
 
-O framework Ecom_merci foi pensado e projetado como uma aplicação que pudesse fornecer os fundamentos básicos necessários para a criação de serviços web que atendessem às necessidades de clientes buscando informatizar o processo de compra e venda online. Embora inicialmente idealizado como uma aplicação voltada para um contexto específico de produtos esportivos, os requisitos foram reaproveitados e especificados de uma forma mais genérica permitindo a identificação de features mais comuns entre os diversos tipos de _E-commerce_ existentes. 
+O framework Ecom_merci foi pensado e projetado como uma aplicação que pudesse fornecer os fundamentos básicos necessários para a criação de serviços web que atendessem às necessidades de clientes buscando informatizar o processo de compra e venda online. Embora inicialmente idealizado como uma aplicação voltada para um contexto específico de produtos esportivos, os requisitos foram reaproveitados e especificados de uma forma mais genérica permitindo a identificação de features mais comuns entre os diversos tipos de _E-commerce_ existentes.
 Após a especificação inicial do framework, foi identificado que sua principal aplicação seria para o suporte do desenvolvimento de aplicações web de e-commerce, sendo classificado como um framework de Infra estrutura que pudesse fornecer as ferramentas, funcionalidades e componentes para serem aproveitados pelas organizações.
 
 <br>
@@ -44,6 +44,15 @@ Após a especificação inicial do framework, foi identificado que sua principal
 
 <br>
 
+Por se tratar de um framework Caixa-preta,  será orientado a Frozen-spots.
+O projeto implementado no Módulo I será utilizado como core, e assim as implementações proverão serviços ás aplicações que farão uso deste.
+Abaixo segue uma representação de como se daŕá essa comunicação entre o fremowork e as aplicações que o utilizarão como base e os serviços que serão disponibilizados.  
+
+![](https://i.imgur.com/GEN7Zix.png)
+
+
+
+
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
 <br>
@@ -51,4 +60,3 @@ Após a especificação inicial do framework, foi identificado que sua principal
 
 ## Referências
 TODO
-
