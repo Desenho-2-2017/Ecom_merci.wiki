@@ -20,7 +20,6 @@
 
 * **[[Especificação]]**
 * **[[Manual do Framework]]**
-* **[[Serialização de dados]]**
 * **[[Níveis de Reutilização]]**
 -----
 **Design** :paintbrush: 
