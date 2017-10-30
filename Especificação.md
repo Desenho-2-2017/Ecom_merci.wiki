@@ -47,7 +47,7 @@ Por se tratar de um framework Caixa-preta,  será orientado a Frozen-spots.
 O projeto implementado no Módulo I será utilizado como core, e assim as implementações proverão serviços ás aplicações que farão uso deste.
 Abaixo segue uma representação de como se daŕá essa comunicação entre o fremowork e as aplicações que o utilizarão como base e os serviços que serão disponibilizados.  
 
-![](https://i.imgur.com/GEN7Zix.png)
+![](https://i.imgur.com/GEN7Zix.png?1)
 
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
