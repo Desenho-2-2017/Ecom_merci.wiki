@@ -13,7 +13,7 @@
 
 <h2 name="Introducao">1.Introdução  
 
-Seguindo o planejamento realizado desde as primeiras atividades de análise de domínio e requisitos, o projeto estará sendo especificado como um Framework, viabilizado através da criação de uma API REST com o framework [Django Rest](). Devido a natureza da aplicação Ecom_merci como um web service de e-commerce adaptável para diferentes contextos foi possível enquadrar diversas de suas funcionalidades atuais (e futuras features planejadas) como soluções para conjuntos de problemas comuns à construção de aplicações na área que busca informatizar o setor de vendas. Nos tópicos seguintes serão abordadas a justificativa para o tipo de Framework adotado, suas particularidades, [níveis de reutilização](), desenvolvimento e utilidades.
+Seguindo o planejamento realizado desde as primeiras atividades de análise de domínio e requisitos, o projeto estará sendo especificado como um Framework, viabilizado através da criação de uma API REST com o framework [Django Rest](). Através da análise das diversas funcionalidades atuais do Ecom_merci e das futuras features planejadas, foi possível mapeá-las como soluções para conjuntos de problemas comuns à construção de aplicações na área que busca informatizar o setor de vendas, devido a natureza da aplicação como um web service de e-commerce adaptável para diferentes contextos. Nos tópicos seguintes serão abordadas a justificativa para o tipo de Framework adotado, suas particularidades, [níveis de reutilização](), desenvolvimento e utilidades.
 
 <br>
 
@@ -39,7 +39,7 @@ Após a especificação inicial do framework, foi identificado que sua principal
 <h2 name="Desenvolvimento">3.Desenvolvimento do Framework
 
 Assim como a experiência do usuário (_User Experience_  - UX ) é de extrema importância a nível de design de interação, o conceito de experiência do desenvolvedor (_Developer Experience_ - DX) surge como um diferencial no desenvolvimento de um framework e é uma extensão do UX.   
-O Framework Ecom_merci foi desenvido seguindo a premissa de que é importante compreender as expectativas e necessidades dos desenvolvedores para que a  experiência do desenvolvedor seja a mais positiva possível. Desta forma, o foco será garantir serviços que sejam úteis e minimalistas a serem utilizados em aplicações que farão uso dele , além de uma boa documentação para guiar o desenvolvedor.  
+O Framework Ecom_merci foi desenvolvido seguindo a premissa de que é importante compreender as expectativas e necessidades dos desenvolvedores para que a  experiência do desenvolvedor seja a mais positiva possível. Desta forma, o foco será garantir serviços que sejam úteis e minimalistas a serem utilizados em aplicações que farão uso dele , além de uma boa documentação para guiar o desenvolvedor.  
 
 <h2 name="Spots">4.Spots do Framework
 
