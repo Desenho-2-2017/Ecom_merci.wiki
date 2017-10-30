@@ -7,7 +7,7 @@ Explorando o conceito de que sistemas de um mesmo domínio de aplicação são s
 
 Com o reaproveitamento dos requisitos foram reduzidos os tempos de desenvolvimento e testes, permitindo uma maior produtividade por parte da equipe. Os requisitos padronizados e declarados como úteis para solução de problemas em diversas situações estão listados abaixo com suas respectivas justificativas: 
 
-* CRUDS - Comuns à diferentes aplicações, utilizados de maneira similar e com poucas adaptações, podem ser destacados no sistema em:
+* Operações Básicas (Criar, Consultar, Atualizar e Deletar) - Comuns à diferentes aplicações, utilizados de maneira similar e com poucas adaptações, podem ser destacados no sistema em:
 - TODO
 
 * Autenticação
