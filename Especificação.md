@@ -13,7 +13,7 @@
 
 <h2 name="Introducao">1.Introdução  
 
-<p align = "justify">Seguindo o planejamento realizado desde as primeiras atividades de análise de domínio e requisitos, o projeto estará sendo especificado como um Framework, viabilizado através da criação de uma API REST com o framework [Django Rest](). Através da análise das diversas funcionalidades atuais do Ecom_merci e das futuras features planejadas, foi possível mapeá-las como soluções para conjuntos de problemas comuns à construção de aplicações na área que busca informatizar o setor de vendas, devido à natureza da aplicação como um web service de e-commerce adaptável para diferentes contextos. Nos tópicos seguintes, serão abordadas a justificativa para o tipo de Framework adotado, suas particularidades, [níveis de reutilização](), desenvolvimento e utilidades.
+Seguindo o planejamento realizado desde as primeiras atividades de análise de domínio e requisitos, o projeto estará sendo especificado como um Framework, viabilizado através da criação de uma API REST com o framework [Django Rest](). Através da análise das diversas funcionalidades atuais do Ecom_merci e das futuras features planejadas, foi possível mapeá-las como soluções para conjuntos de problemas comuns à construção de aplicações na área que busca informatizar o setor de vendas, devido à natureza da aplicação como um web service de e-commerce adaptável para diferentes contextos. Nos tópicos seguintes, serão abordadas a justificativa para o tipo de Framework adotado, suas particularidades, [níveis de reutilização](), desenvolvimento e utilidades.
 
 <br>
 
