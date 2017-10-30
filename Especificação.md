@@ -50,7 +50,13 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 ![](https://i.imgur.com/GEN7Zix.png?1)
 
 <h3 name="Serializers">4.1.Serializers
-<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON.
+<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON.O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do Router.Register
+
+![](https://i.imgur.com/po5jvOz.png)
+
+![](https://i.imgur.com/DEZqIHk.png)
+
+![](https://i.imgur.com/Js8amyV.png)
 
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
