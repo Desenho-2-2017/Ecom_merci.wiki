@@ -4,7 +4,7 @@
 > [1. Introdução](#Introducao)<br>  
 > [2. Tipo de Framework](#Tipo)<br>  
 > [2.1 Justificativa do Framework adotado](#Justificativa)<br>
-> [2.2 Uso do Framework](#Utilizacao)<br><br>
+> [2.2 Uso do Framework](#Utilizacao)<br>  
 > [3. Desenvolvimento do Framework](#Desenvolvimento)<br>  
 > [4. Spots do Framework](#Spots)<br>  
 > [5. Padrões de Projeto do Framework](#Padroes)<br>   
@@ -38,8 +38,6 @@ Após a especificação inicial do framework, foi identificado que sua principal
 <h2 name="Desenvolvimento">3.Desenvolvimento do Framework
 
 <br>
-
-
 <h2 name="Spots">4.Spots do Framework
 
 <br>
@@ -50,13 +48,9 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 ![](https://i.imgur.com/GEN7Zix.png)
 
-
-
-
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
 <br>
-
 
 ## Referências
 TODO
