@@ -8,6 +8,7 @@
 > [3. Desenvolvimento do Framework](#Desenvolvimento)<br>  
 > [4. Spots do Framework](#Spots)<br>  
 > [5. Padrões de Projeto do Framework](#Padroes)<br>   
+
 <br>
 
 <h2 name="Introducao">1.Introdução  
@@ -36,8 +37,11 @@ Após a especificação inicial do framework, foi identificado que sua principal
 <br>
 
 <h2 name="Desenvolvimento">3.Desenvolvimento do Framework
-
 <br>
+
+Assim como a experiência do usuário (_User Experience_  - UX ) é de extrema importância a nível de design de interação, o conceito de experiência do desenvolvedor (_Developer Experience_ - DX) surge como um diferencial no desenvolvimento de um framework e é uma extensão do UX.   
+O Framework Ecom_merci foi desenvido seguindo a premissa de que é importante compreender as expectativas e necessidades dos desenvolvedores para que a  experiência do desenvolvedor seja a mais positiva possível. Desta forma, o foco será garantir serviços que sejam úteis e minimalistas a serem utilizados em aplicações que farão uso dele , além de uma boa documentação para guiar o desenvolvedor.  
+
 <h2 name="Spots">4.Spots do Framework
 
 <br>
