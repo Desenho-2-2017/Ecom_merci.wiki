@@ -1,8 +1,8 @@
 ## Sumário
 <br>
 
-> [1. Introdução](#Introducao)<br>  
-> [2. Tipo de Framework](#Tipo)<br>  
+> [1. Introdução](#Introducao)<br>    
+> [2. Tipo de Framework](#Tipo)<br>    
 > [2.1 Justificativa do Framework adotado](#Justificativa)<br>
 > [2.2 Uso do Framework](#Utilizacao)<br>  
 > [3. Desenvolvimento do Framework](#Desenvolvimento)<br>  
@@ -37,14 +37,11 @@ Após a especificação inicial do framework, foi identificado que sua principal
 <br>
 
 <h2 name="Desenvolvimento">3.Desenvolvimento do Framework
-<br>
 
 Assim como a experiência do usuário (_User Experience_  - UX ) é de extrema importância a nível de design de interação, o conceito de experiência do desenvolvedor (_Developer Experience_ - DX) surge como um diferencial no desenvolvimento de um framework e é uma extensão do UX.   
 O Framework Ecom_merci foi desenvido seguindo a premissa de que é importante compreender as expectativas e necessidades dos desenvolvedores para que a  experiência do desenvolvedor seja a mais positiva possível. Desta forma, o foco será garantir serviços que sejam úteis e minimalistas a serem utilizados em aplicações que farão uso dele , além de uma boa documentação para guiar o desenvolvedor.  
 
 <h2 name="Spots">4.Spots do Framework
-
-<br>
 
 Por se tratar de um framework Caixa-preta,  será orientado a Frozen-spots.
 O projeto implementado no Módulo I será utilizado como core, e assim as implementações proverão serviços ás aplicações que farão uso deste.
@@ -52,9 +49,11 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 ![](https://i.imgur.com/GEN7Zix.png)
 
+<br>
+
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
-<br>
+
 
 ## Referências
 TODO
