@@ -52,4 +52,6 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
 ## Referências
-TODO
+
+* [Django Rest Framework - Model Serialize](http://www.django-rest-framework.org/api-guide/serializers/#modelserializer)
+* [Documentação Django Rest Framework - API](http://drfdocs.com/live-api/)
