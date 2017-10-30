@@ -49,11 +49,7 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 ![](https://i.imgur.com/GEN7Zix.png)
 
-<br>
-
 <h2 name="Padroes">5.Padrões de Projeto do Framework
-
-
 
 ## Referências
 TODO
