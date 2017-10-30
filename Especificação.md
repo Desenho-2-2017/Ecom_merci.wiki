@@ -49,6 +49,9 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 ![](https://i.imgur.com/GEN7Zix.png?1)
 
+<h3 name="Serializers">4.1.Serializers
+<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON.
+
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
 ## Referências
