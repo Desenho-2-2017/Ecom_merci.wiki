@@ -16,7 +16,7 @@
 >###### [2.2 Gerenciamento de produtos](#22-gerenciamento-de-produtos-1)
 >###### [2.3 Gerenciamento de compras](#23-gerenciamento-de-compras-1)
 
-
+---
 
 ## 1. Instalação   
 
