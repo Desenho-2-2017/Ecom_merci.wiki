@@ -83,6 +83,9 @@ URLs (urls.py):
 
 [[images/django-logo.png|Django]]
 
+Django é um framework web de alto nível escrito em Python que estimula o desenvolvimento rápido e limpo. Django foi projetado para lidar com dois desafios: os prazos apertados e os requisitos rígidos dos experientes desenvolvedores web que o criaram. Ele permite que você construa rapidamente aplicações web de alto desempenho e elegância. Django se concentra no máximo de automatização possível e adere ao princípio DRY (não se repita).
+
+
 <h3 name="django-rest-api">6.2. Django Rest API
 
 [[images/django-rest-logo.png|Django Rest]]
