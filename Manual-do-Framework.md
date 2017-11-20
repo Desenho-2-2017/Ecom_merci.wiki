@@ -32,8 +32,7 @@ Para instalar o Framework em sua máquina será necessário realizar a seguinte 
 ### 1.2 Configurando o VirtualEnv  
 Tenha as Dependências citadas acima instaladas na sua máquina.  
 
-Siga as instruções de instalação do virtualenvwrapper [(neste link)] 
-(https://virtualenvwrapper.readthedocs.io/en/latest/).  
+Siga as instruções de instalação do virtualenvwrapper [neste link](https://virtualenvwrapper.readthedocs.io/en/latest/).  
 
 #### 1.2.1 Configurando o seu ambiente  
 Adicione as seguintes linhas no arquivo ~/.bashrc  
