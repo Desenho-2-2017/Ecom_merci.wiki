@@ -76,6 +76,12 @@ URLs (urls.py):
 
 <h2 name="embasamento-tecnológico">6.Embasamento Tecnológico
 
+<h3 name="django">6.1. Django
+
+<h3 name="django-rest-api">6.2. Django Rest API
+
+<h3 name="swagger">6.2. Swagger
+
 ## Referências
 
 * [Django Rest Framework - Model Serialize](http://www.django-rest-framework.org/api-guide/serializers/#modelserializer)
