@@ -9,6 +9,9 @@
 >##### [4. Spots do Framework](#Spots) 
 >##### [5. Padrões de Projeto do Framework](#Padroes) 
 >##### [6. Embasamento Tecnológico](#embasamento-tecnológico)  
+>>##### [6.1 Django](#django)  
+>>##### [6.2 Django Rest API](#django-rest-api)  
+>>##### [6.3 Swagger](#swagger)  
 
 ---
 
@@ -80,7 +83,7 @@ URLs (urls.py):
 
 <h3 name="django-rest-api">6.2. Django Rest API
 
-<h3 name="swagger">6.2. Swagger
+<h3 name="swagger">6.3. Swagger
 
 ## Referências
 
