@@ -47,7 +47,13 @@ Por se tratar de um framework Caixa-preta,  será orientado a Frozen-spots.
 <p align = "justify">O projeto implementado no Módulo I será utilizado como core, e assim as implementações proverão serviços às aplicações que farão uso deste.
 Abaixo segue uma representação de como se daŕá essa comunicação entre o fremework e as aplicações que o utilizarão como base e os serviços que serão disponibilizados.  
 
+**Esquema**
+
 ![](https://i.imgur.com/GEN7Zix.png?1)
+
+**Diagrama de Classes**
+
+![](https://i.imgur.com/4tAPU7c.png)
 
 <h3 name="Serializers">4.1.Serializers
 <p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON.O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do Router.Register
