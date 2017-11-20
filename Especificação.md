@@ -1,13 +1,13 @@
 ## Sumário
 <br>
 
->##### [1. Introdução](#Introducao) 
->##### [2. Tipo de Framework](#Tipo) 
->>###### [2.1 Justificativa do Framework adotado](#Justificativa) 
->>###### [2.2 Uso do Framework](#Utilizacao) 
->##### [3. Desenvolvimento do Framework](#Desenvolvimento) 
->##### [4. Spots do Framework](#Spots) 
->##### [5. Padrões de Projeto do Framework](#Padroes) 
+>##### [1. Introdução](#Introducao)
+>##### [2. Tipo de Framework](#Tipo)
+>>###### [2.1 Justificativa do Framework adotado](#Justificativa)
+>>###### [2.2 Uso do Framework](#Utilizacao)
+>##### [3. Desenvolvimento do Framework](#Desenvolvimento)
+>##### [4. Spots do Framework](#Spots)
+>##### [5. Padrões de Projeto do Framework](#Padroes)
 >##### [6. Embasamento Tecnológico](#embasamento-tecnológico)  
 >>##### [6.1 Django](#django)  
 >>##### [6.2 Django Rest API](#django-rest-api)  
@@ -45,7 +45,7 @@ Após a especificação inicial do framework, foi identificado que sua principal
 Assim como a experiência do usuário (_User Experience_  - UX ) é de extrema importância a nível de design de interação, o conceito de experiência do desenvolvedor (_Developer Experience_ - DX) surge como um diferencial no desenvolvimento de um framework e é uma extensão do UX.   
 O Framework Ecom_merci foi desenvolvido seguindo a premissa de que é importante compreender as expectativas e necessidades dos desenvolvedores para que a  experiência do desenvolvedor seja a mais positiva possível. Desta forma, o foco será garantir serviços que sejam úteis e minimalistas a serem utilizados em aplicações que farão uso dele , além de uma boa documentação para guiar o desenvolvedor.  
 
-<h2 name="Spots">4.Spots do Framework 
+<h2 name="Spots">4.Spots do Framework
 
 Por se tratar de um framework Caixa-preta,  será orientado a Frozen-spots.
 <p align = "justify">O projeto implementado no Módulo I será utilizado como core, e assim as implementações proverão serviços às aplicações que farão uso deste.
@@ -81,9 +81,15 @@ URLs (urls.py):
 
 <h3 name="django">6.1. Django
 
+[[images/django-logo.png|Django]]
+
 <h3 name="django-rest-api">6.2. Django Rest API
 
+[[images/django-rest-logo.png|Django Rest]]
+
 <h3 name="swagger">6.3. Swagger
+
+[[images/swagger-logo.png|Swagger]]
 
 ## Referências
 
