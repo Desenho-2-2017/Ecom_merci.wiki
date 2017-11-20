@@ -23,7 +23,7 @@ Seguindo o planejamento realizado desde as primeiras atividades de análise de d
 
 <h2 name="Tipo">2.Tipo de Framework
 
-Com a utilização das diversas ferramentas oferecidas pelo Framework Django Rest, assim como o modo que a aplicação foi projetada e desenvolvida inicialmente, é possível classificar o framework Ecom_merci como _Black Box_ ou Caixa Preta. O Django Rest permite escrever as novas API views à partir das Class based views do Ecom_merci, garantindo desse modo a reutilização de funcionalidade comum.
+Com a utilização das diversas ferramentas oferecidas pelo Framework Django Rest, assim como o modo que a aplicação foi projetada e desenvolvida inicialmente, é possível classificar o framework Ecom_merci como _Black Box_ ou Caixa Preta.
 
 <br>
 
@@ -59,8 +59,30 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 ![](https://i.imgur.com/4tAPU7c.png)
 
-<h3 name="Serializers">4.1.Serializers
-<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON.O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do Router.Register
+<h2 name="Padroes">5.Padrões de Projeto do Framework
+
+<h2 name="embasamento-tecnológico">6.Embasamento Tecnológico
+
+<h3 name="django">6.1. Django
+
+[[images/django-logo.png|Django]]
+
+_Django_ é um framework web de alto nível escrito em Python que estimula o desenvolvimento rápido e limpo.
+_Django_ foi projetado para lidar com dois desafios: os prazos apertados e os requisitos rígidos dos experientes desenvolvedores web que o criaram. Ele permite que você construa rapidamente aplicações web de alto desempenho e elegância. _Django_ se concentra no máximo de automatização possível e adere ao princípio DRY (não se repita).
+
+_Django_ trabalha sem necessidade de uso de scripts SQL, os modelos de dados, ou _Models_ , são escritas inteiramente em python e os métodos de acesso ao banco são gerados automaticamente pelo _Django_.
+
+A arquitetura do Django é uma arquitetura n camadas conhecida como MCT, _Model_, _Controller_, _Template_.
+
+
+<h3 name="django-rest-api">6.2. Django Rest API
+
+[[images/django-rest-logo.png|Django Rest]]
+
+Django REST framework é uma ferramenta para criação de APIs Django que utiliza de Viewsets e Serializers. O Django Rest permite escrever as novas API views à partir das Class based views do Ecom_merci, garantindo desse modo a reutilização de funcionalidade comum.
+
+#### Serializers
+<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON. O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do _"Router.Register"_ .
 
 Serializer(serializers.py):
 <br>
@@ -74,21 +96,6 @@ URLs (urls.py):
 <br>
 ![](https://i.imgur.com/Js8amyV.png)
 
-
-<h2 name="Padroes">5.Padrões de Projeto do Framework
-
-<h2 name="embasamento-tecnológico">6.Embasamento Tecnológico
-
-<h3 name="django">6.1. Django
-
-[[images/django-logo.png|Django]]
-
-Django é um framework web de alto nível escrito em Python que estimula o desenvolvimento rápido e limpo. Django foi projetado para lidar com dois desafios: os prazos apertados e os requisitos rígidos dos experientes desenvolvedores web que o criaram. Ele permite que você construa rapidamente aplicações web de alto desempenho e elegância. Django se concentra no máximo de automatização possível e adere ao princípio DRY (não se repita).
-
-
-<h3 name="django-rest-api">6.2. Django Rest API
-
-[[images/django-rest-logo.png|Django Rest]]
 
 <h3 name="swagger">6.3. Swagger
 
