@@ -59,6 +59,8 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 ![](https://i.imgur.com/4tAPU7c.png)
 
+[Ampliar Imagem](https://camo.githubusercontent.com/ce6abfd20d4c0ddf40a647f804dd57dc336a37a2/68747470733a2f2f692e696d6775722e636f6d2f347441505537632e706e67)
+
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
 <h2 name="embasamento-tecnológico">6.Embasamento Tecnológico
@@ -82,7 +84,7 @@ A arquitetura do Django é uma arquitetura n camadas conhecida como MCT, _Model_
 Django REST framework é uma ferramenta para criação de APIs Django que utiliza de Viewsets e Serializers. O Django Rest permite escrever as novas API views à partir das Class based views do Ecom_merci, garantindo desse modo a reutilização de funcionalidade comum.
 
 #### Serializers
-<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser falcilmente renderizados em XML e JSON. O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do _"Router.Register"_ .
+<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser facilmente renderizados em XML e JSON. O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do _"Router.Register"_ .
 
 Serializer(serializers.py):
 <br>
