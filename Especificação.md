@@ -63,6 +63,9 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
+<br>
+
+
 <h2 name="embasamento-tecnológico">6.Embasamento Tecnológico
 
 <h3 name="django">6.1. Django
