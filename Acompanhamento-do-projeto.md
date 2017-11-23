@@ -15,3 +15,6 @@ As tarefas relacionadas ao projeto são adicionadas ao kanban, ferramenta que pe
 
 # Quadro de conhecimento
 O Quadro de conhecimento exibe o nível de confiança referente ao conhecimento de cada membro do time diante das ferramentas utilizadas no projeto. Dessa forma, conforme necessidade, podem ser implementadas medidas de incentivo à disseminação de conhecimento e capacitação entre os membros do time. Acesso ao nosso [quadro de conhecimento aqui!](https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5qyCORQTc8UvMTkr4Nx7HVWY1OS9FEg1c4DE-AZ4nEDh5AkWzglHrd8nX_OZcqicFwIrmoWcFGD_H/pubhtml?gid=0&single=true)
+
+# Atas de Reunião 
+<p align = "justify">As atas de reunião são especialmente úteis para o gerenciamento dos objetivos e decisões de projeto envolvidos em cada reunião de grupo. Nossas atas contém todas as informações relevantes para o rastreamento de decisões, objetivos, discussões e participações dos membros. </p>
