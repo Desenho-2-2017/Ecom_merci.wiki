@@ -21,6 +21,7 @@
 * **[[Especificação]]**
 * **[[Manual do Framework]]**
 * **[[Níveis de Reutilização]]**
+* **[[Guia de Instalação e Pré-Requisitos]]**
 -----
 **Design** :paintbrush: 
 
