@@ -24,13 +24,6 @@
 * **[[Guia de Instalação e Pré-Requisitos]]**
 * **[[Licença de Uso]]**
 -----
-**Design** :paintbrush: 
-
-* **[[Guia de Estilo - Interface]]**  
-* **[[Protótipo]]**   
-* **[[Rich Picture]]** 
-* **[[IStar]]**
------  
 **Gerenciamento de Projeto** :boom: 
 
 * **[[Acompanhamento do Projeto]]** 
@@ -38,6 +31,13 @@
 * **[[Plano de Gerenciamento de Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
 -----
+**Design** :paintbrush: 
+
+* **[[Guia de Estilo - Interface]]**  
+* **[[Protótipo]]**   
+* **[[Rich Picture]]** 
+* **[[IStar]]**
+-----  
 **Código** :woman_technologist:
 
 * **[[Guia de estilo - Código]]**  
