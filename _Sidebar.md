@@ -32,7 +32,7 @@
 * **[[Plano de Gerenciamento de Riscos]]** 
 * **[[Monitoramento e Controle dos Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
-* **[[Monitoramento e Controle dos Riscos]]** 
+* **[[Monitoramento e Controle dos Escopo]]** 
 -----
 **Design** :paintbrush: 
 
