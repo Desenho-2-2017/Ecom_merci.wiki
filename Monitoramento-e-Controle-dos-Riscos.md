@@ -18,11 +18,13 @@ E a nível de gerenciamento de projeto e relacionado a :
 ## Matriz de impacto de riscos Organizacionais 
 ![Riscos organizacionais](http://i.imgur.com/Hqjdvw9.png)
 
-O risco identificado a nível organizacional foi **Trancamento ou abandono da disciplina** com alto impacto, porém  risco pouco crítico.
+O risco identificado a nível organizacional foi relacionado ao **Trancamento ou abandono da disciplina** com alto impacto, porém  risco pouco crítico.  
+**Risco identificado -** Trancamento da disciplina por parte de um dos membros.  
 Foi seguida a ação reativa proposta. 
 
 ## Matriz de impacto de riscos no Gerenciamento do projeto
-![Riscos de Gerenciamento do Projeto](http://i.imgur.com/0ZKTQ5F.png)
+![Riscos de Gerenciamento do Projeto](http://i.imgur.com/0ZKTQ5F.png)  
 
-O risco identificado a nível de gerenciamento do projeto foi **Escopo pouco definido** com alto impacto e risco crítico. 
-Foi seguida a ação reativa proposta. 
+O risco identificado a nível de gerenciamento do projeto foi relacionado ao **Escopo pouco definido** com alto impacto e risco crítico.   
+**Risco identificado -** Variação de escopo tanto a nível de funcionalidades, como também de definição de implementação de um e-commerce para desenvolvimento de um framework para implementação de novas aplicações de comércio virtual.  
+Foi seguida a ação reativa proposta.   
