@@ -6,7 +6,7 @@ O estilo arquitetural adotado foi o N-camadas, o qual organiza o sistema em um c
 
 ![arquitetura mvc](https://arquivo.devmedia.com.br/artigos/Joel_Rodrigues/Guias/guia-aspnet-mvc-1.png)
 
-Um Padrão Arquitetural que separa estruturalmente o projeto do software em três partes:  
+O padrão arquitetural adotado foi o MVC, que separa estruturalmente o projeto em três camadas:  
 
 * Model;  
 * View;  
