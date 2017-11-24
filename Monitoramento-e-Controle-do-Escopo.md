@@ -1,6 +1,6 @@
 <br>
 
-<p align = "justify">Durante o gerenciamento e controle do escopo, o escopo definido no projeto inicial variou conforme as funcionalidades identificadas como inviáveis ou com necessidade de atualizações ou mudanças conforme o tempo disponível e domínio da tecnologia por parte da equipe.
+<p align = "justify">Durante o gerenciamento e controle, o escopo definido no projeto inicial variou conforme as funcionalidades identificadas como inviáveis ou com necessidade de atualizações ou mudanças conforme o tempo disponível, novas decisões e domínio da tecnologia por parte da equipe.
 
 Segue abaixo a estrutura seguida para monitorar e controlar os riscos identificados
 
