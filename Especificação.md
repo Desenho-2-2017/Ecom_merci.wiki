@@ -57,9 +57,8 @@ Abaixo segue uma representação de como se daŕá essa comunicação entre o fr
 
 **Diagrama de Classes**
 
-![](https://i.imgur.com/4tAPU7c.png)
-
-[Ampliar Imagem](https://camo.githubusercontent.com/ce6abfd20d4c0ddf40a647f804dd57dc336a37a2/68747470733a2f2f692e696d6775722e636f6d2f347441505537632e706e67)
+![ultimo](https://i.imgur.com/lf5bFEm.png)
+ [Veja a imagem ampliada](https://camo.githubusercontent.com/9c09d1cf109ac36b0b4d6eaa94fdae8c2aa84923/68747470733a2f2f692e696d6775722e636f6d2f6c66356246456d2e706e67)
 
 <h2 name="Padroes">5.Padrões de Projeto do Framework
 
