@@ -13,9 +13,10 @@ Segue abaixo a estrutura seguida para monitorar e controlar os riscos identifica
 
 Mudanças necessárias:
 
-* A funcionalidade Favoritos não implementada.  
-* A classe Phone foi adicionada como atributo da classe User  
-* A funcionalidade CustumerReview não foi implementada  
-* A classe Adress foi adicionada como atributo da classe User  
+* A funcionalidade Favoritos não foi implementada.  
+* A classe Phone foi desconsiderada e foi adicionada como atributo da classe User  
+* A funcionalidade CustomerReview não foi implementada  
+* A classe Adress foi desconsiderada e foi adicionada como atributo da classe User  
 * Foram identificadas relações de Todo-Parte na estrutura do projeto  
-* O projeto mudou o objetivo de criação de um e-commerce para criação de um framework para construção de e-commerce  
+* O projeto mudou o objetivo de criação de um e-commerce para criação de um framework para construção de e-commerce 
+* O atributo cell phone foi adicionada a classe User   
