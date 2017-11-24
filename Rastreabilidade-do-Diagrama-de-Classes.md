@@ -29,3 +29,5 @@ A evolução da diagramação de classes é evidenciada abaixo :
 
 ![ultimo](https://i.imgur.com/lf5bFEm.png)
  [Veja a imagem ampliada](https://camo.githubusercontent.com/9c09d1cf109ac36b0b4d6eaa94fdae8c2aa84923/68747470733a2f2f692e696d6775722e636f6d2f6c66356246456d2e706e67)
+
+Visualize melhor a evolução dos diagramas por meio dessa apresentação de slides ([Diagrama de Classes](https://docs.google.com/presentation/d/1kAwMI0zDz4cMMp0IUZZzAfUsOpS8ERCCnhxZGPDOwrc/edit?usp=sharing))
