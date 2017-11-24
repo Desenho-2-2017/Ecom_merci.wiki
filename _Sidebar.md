@@ -29,7 +29,8 @@
 * **[[Acompanhamento do Projeto]]** 
 * **[[Atas de Reunião]]** 
 * **[[Rastreabilidade do Diagrama de Classes]]** 
-* **[[Plano de Gerenciamento de Riscos]]**  
+* **[[Plano de Gerenciamento de Riscos]]** 
+* **[[Monitoramento e Controle dos Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
 -----
 **Design** :paintbrush: 
