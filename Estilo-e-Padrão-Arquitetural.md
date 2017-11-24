@@ -30,4 +30,4 @@ Responsável por:
 
 Responsável por:
 
-* Exibe as funcionalidades implementadas ao usuário utilizando-se um design de interação 
+* Exibe as funcionalidades implementadas ao usuário por meio de um design de interação 
