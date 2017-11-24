@@ -15,7 +15,7 @@
 
 ### 2.1.2 Organizacional
 
-* Recursos -  Riscos relacionados aos recursos humanos, financeiros e humanos envolvidos no projeto.
+* Recursos -  Riscos relacionados aos recursos humanos e financeiros envolvidos no projeto.
 * Priorização - Riscos relacionados a priorização de atividades e funcionalidades a serem desenvolvidas.
 * Disponibilidade - Riscos relacionados a disponibilidade da equipe e de infraestrutura para o projeto.
 
