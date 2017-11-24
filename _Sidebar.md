@@ -62,3 +62,7 @@
 
 * **[[GOFs]]**
 * **[[GRASPs]]**
+
+## Estilo Arquitetural
+
+* **[[Estilo e Padrão Arquitetural]]**
