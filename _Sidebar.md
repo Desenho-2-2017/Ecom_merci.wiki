@@ -28,6 +28,7 @@
 
 * **[[Acompanhamento do Projeto]]** 
 * **[[Atas de Reunião]]** 
+* **[[Rastreabilidade do Diagrama de Classes]]** 
 * **[[Plano de Gerenciamento de Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
 -----
