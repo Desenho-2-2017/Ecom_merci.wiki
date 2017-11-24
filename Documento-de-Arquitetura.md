@@ -51,9 +51,9 @@ Este documento está estruturado da seguinte forma:
 
 ### **Diagrama de Pacotes**
 
-[[/images/diagrama_pacotes.png|Diagrama de pacotes]]
+[[https://i.imgur.com/B5nCUao.png|Diagrama de pacotes]]
 
-[Visualize o digrama de pacotes exibido acima em tamanho ampliado](https://raw.githubusercontent.com/wiki/Desenho-2-2017/Ecom_merci/images/diagrama_pacotes.png).
+[Visualize o digrama de pacotes exibido acima em tamanho ampliado](https://camo.githubusercontent.com/a01ef44f18d7903fd1ca6d5df3d1eed68a899cc9/68747470733a2f2f692e696d6775722e636f6d2f42356e4355616f2e706e67).
 
 ### **Diagrama de Sequências**
 
