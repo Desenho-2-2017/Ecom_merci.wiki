@@ -27,5 +27,5 @@ A evolução da diagramação de classes é evidenciada abaixo :
 
 ## Versão 5.0
 
-![ultimo](https://i.imgur.com/8Q8XU5y.png)
- [Veja a imagem ampliada](https://camo.githubusercontent.com/65ac78ab5a2c7ebdada39b857ab179d4f8611ba7/68747470733a2f2f692e696d6775722e636f6d2f385138585535792e706e67)
+![ultimo](https://i.imgur.com/lf5bFEm.png)
+ [Veja a imagem ampliada](https://camo.githubusercontent.com/9c09d1cf109ac36b0b4d6eaa94fdae8c2aa84923/68747470733a2f2f692e696d6775722e636f6d2f6c66356246456d2e706e67)
