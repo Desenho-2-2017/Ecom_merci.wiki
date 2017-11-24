@@ -1,0 +1,21 @@
+<br>
+
+<p align = "justify">Durante o gerenciamento e controle do escopo, o escopo definido no projeto inicial variou conforme as funcionalidades identificadas como viáveis conforme o tempo disponível e domínio da tecnologia por parte da equipe.
+
+Segue abaixo a estrutura seguida para monitorar e controlar os riscos identificados
+
+# Gerenciamento de Mudança
+<p align = "justify">As mudanças de escopo que ocorrera no decorrer do projeto foram tratadas segundo o subprocesso Gerenciar Mudança:
+
+<br>
+
+![GerenciarMudanca](http://i.imgur.com/t3qY08B.png)
+
+Mudanças necessárias:
+
+* A funcionalidade Favoritos não implementada.  
+* A classe Phone foi adicionada como atributo da classe User  
+* A funcionalidade CustumerReview não foi implementada  
+* A classe Adress foi adicionada como atributo da classe User  
+* Foram identificadas relações de Todo-Parte na estrutura do projeto  
+* O projeto mudou o objetivo de criação de um e-commerce para criação de um framework para construção de e-commerce  
