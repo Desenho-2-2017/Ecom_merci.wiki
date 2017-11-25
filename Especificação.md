@@ -86,7 +86,7 @@ A arquitetura do Django é uma arquitetura n camadas conhecida como MVT, _Model_
 Django REST framework é uma ferramenta para criação de APIs Django que utiliza de Viewsets e Serializers. O Django Rest permite escrever as novas API views à partir das Class based views do Ecom_merci, garantindo desse modo a reutilização de funcionalidade comum.
 
 #### Serializers
-<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser facilmente renderizados em XML e JSON. O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do _Router_._Register_ .
+<p align = "justify">A implementação dos frozen spots será feita através de serializers. As serializers são classes do Django Rest que permitem que dados complexos como querysets e instancias de Model sejam convertidos em tipos de dados Python que podem ser facilmente renderizados em XML e JSON. O uso das serializers será feito diretamento com o uso de Viewsets onde é gerada a view utilizando a serializer. A viewset é usada posteriormente nas rotas com o uso do ```router.register```.
 
 Serializer(serializers.py):
 <br>
