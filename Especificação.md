@@ -76,7 +76,7 @@ _Django_ foi projetado para lidar com dois desafios: os prazos apertados e os re
 
 _Django_ trabalha sem necessidade de uso de scripts SQL, os modelos de dados, ou _Models_ , são escritas inteiramente em python e os métodos de acesso ao banco são gerados automaticamente pelo _Django_.
 
-A arquitetura do Django é uma arquitetura n camadas conhecida como MCT, _Model_, _Controller_, _Template_.
+A arquitetura do Django é uma arquitetura n camadas conhecida como MVT, _Model_, _View_, _Template_.
 
 
 <h3 name="django-rest-api">6.2. Django Rest API
