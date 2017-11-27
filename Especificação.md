@@ -90,15 +90,16 @@ Django REST framework é uma ferramenta para criação de APIs Django que utiliz
 
 Serializer(serializers.py):
 <br>
-![](https://i.imgur.com/po5jvOz.png)
+[[images/serializer.png|Serializer]]
 
 Viewset(views.py):
 <br>
-![](https://i.imgur.com/DEZqIHk.png)
+[[images/viewset1.png|Viewset1]]
+[[images/viewset2.png|Viewset2]]
 
 URLs (urls.py):
 <br>
-![](https://i.imgur.com/Js8amyV.png)
+[[images/urls.png|Urls]]
 
 
 <h3 name="swagger">6.3. Swagger
