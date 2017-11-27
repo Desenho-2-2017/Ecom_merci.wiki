@@ -113,6 +113,8 @@ Recebe o ID do objeto a ser modificado e uma lista dos atributos _obrigatórios_
 
 Os detalhes de uso dos metodos estão descritos por funcionalidade na ferramenta Swagger que pode ser acessada a partir da url ```seuserver.com/docs/```, ou rodando em servidor local a partir da url ```localhost:8000/docs```.
 
+[![video_explicativo](https://img.youtube.com/vi/rklgJCKr8E4/0.jpg)](https://www.youtube.com/watch?v=rklgJCKr8E4)
+
 Para acessar todos os serviços, exceto o de gerenciamento de usuários, você precisará estar autenticado(_logado_) em uma conta _super_. Para criar um _super_user_ é necessário estar no terminal na pasta do projeto e digitar o seguinte comando:
 ```
 python3 manage.py createsuperuser
