@@ -112,7 +112,8 @@ PUT{ID}
 Recebe o ID do objeto a ser modificado e uma lista dos atributos _obrigatórios_ a serem modificados.
 
 Os detalhes de uso dos metodos estão descritos por funcionalidade na ferramenta Swagger que pode ser acessada a partir da url ```seuserver.com/docs/```, ou rodando em servidor local a partir da url ```localhost:8000/docs```.
-Para acessar os dados de cada um dos serviços é simples, basta clicar no serviço desejado. O video-tutorial a seguir demostra como acessar as funcionalidades a partir do swagger:
+Para acessar os dados de cada um dos serviços é simples, basta clicar no serviço desejado. O video-tutorial a seguir demostra como acessar as funcionalidades a partir do swagger: 
+
 [![video_explicativo](https://img.youtube.com/vi/rklgJCKr8E4/0.jpg)](https://www.youtube.com/watch?v=rklgJCKr8E4)
 
 Para acessar todos os serviços, exceto o de gerenciamento de usuários, você precisará estar autenticado(_logado_) em uma conta _super_. Para criar um _super_user_ é necessário estar no terminal na pasta do projeto e digitar o seguinte comando:
