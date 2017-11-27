@@ -39,11 +39,3 @@ Responsável por:
 * Faz o papel da Controller do MVC purista.
 
  A camada de lógica de negócios. Esta camada contém a lógica que acessa as models e submete para a(s) model(s) apropriada(s). Você pode pensar nisso como a ponte entre models e templates.
-
-### Controller (Controladora)
-
-A papel da Controller do Django é feita pela classe ```models.Manager```.São poucos os casos que tal classe é sobreescrita.
-
-Há um exemplo da sobreescrita dessa classe no nosso projeto:
-
-[[images/controller.png|Controller]]
