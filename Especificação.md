@@ -105,6 +105,8 @@ URLs (urls.py):
 
 [[images/swagger-logo.png|Swagger]]
 
+A Swagger é a maior plataforma de desenvolvedores de API do mundo para a especificação OpenAPI (OAS), permitindo o desenvolvimento em todo o ciclo de vida da API, desde o design e documentação até testes e implantação. Este Framework nos auxiliou a uma melhor e mais clara documentação sobre o nosso projeto, com isso facilitando a vida dos usuários do Ecom_merci.
+
 ## Referências
 
 * [Django Rest Framework - Model Serialize](http://www.django-rest-framework.org/api-guide/serializers/#modelserializer)
