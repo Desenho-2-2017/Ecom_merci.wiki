@@ -1,19 +1,17 @@
 ## Sumário
 
-##### [1. Instalação](#1-instalação-1)
->###### [1.1 Dependências](#11-dependências-1)
->###### [1.2 Configurando o VirtualEnv](#12-configurando-o-virtualenv-1)
->>###### [1.2.1 Configurando o seu ambiente](#121-configurando-o-seu-ambiente-1)
->>###### [1.2.2 Clonando o Repositório](#122-clonando-o-repositório-1)
->>###### [1.2.3 Criando um VirtualEnv](#123-criando-um-virtualenv-1)
-
->###### [1.3 Configurando seu Projeto](#13-configurando-seu-projeto-1)
->>###### [1.3.1 Gerando sua SECRET_KEY ](#131-gerando-sua-secret_key)
-
+##### [1. Instalação do Framework](#1-instalação-do-framework-1)
+###### [1.1 Dependências](#11-dependências-1)
+###### [1.2 Configurando o VirtualEnv](#12-configurando-o-virtualenv-1)
+###### [1.2.1 Configurando o seu ambiente](#121-configurando-o-seu-ambiente-1)
+###### [1.2.2 Clonando o Repositório](#122-clonando-o-repositório-1)
+###### [1.2.3 Criando um VirtualEnv](#123-criando-um-virtualenv-1)
+###### [1.3 Configurando seu Projeto](#13-configurando-seu-projeto-1)
+###### [1.3.1 Gerando sua SECRET_KEY ](#131-gerando-sua-secret_key)
 ##### [2. Serviços](#2-serviços-1)
->###### [2.1 Gerenciamento de usuários](#21-gerenciamento-de-usuários-1)
->###### [2.2 Gerenciamento de produtos](#22-gerenciamento-de-produtos-1)
->###### [2.3 Gerenciamento de compras](#23-gerenciamento-de-compras-1)
+###### [2.1 Gerenciamento de usuários](#21-gerenciamento-de-usuários-1)
+###### [2.2 Gerenciamento de produtos](#22-gerenciamento-de-produtos-1)
+###### [2.3 Gerenciamento de compras](#23-gerenciamento-de-compras-1)
 
 ---
 
