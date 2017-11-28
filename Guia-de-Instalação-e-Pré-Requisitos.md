@@ -4,7 +4,7 @@
 
 ## Pré-Requisitos para utilização do framework
 
-* O framework Ecom_merci foi desenvolvido e especificado para ser utilizado por aplicações desenvolvidas com o [Python 3.0](https://www.python.org/download/releases/3.0/)
+* O framework Ecom_merci foi desenvolvido e especificado para ser utilizado por aplicações desenvolvidas com o [Python 3](https://www.python.org/download/releases/3.0/)
 * A aplicação pode ser integrada com qualquer versão python 3.X.X
 * Devido a utilização desta versão do python será necessário o pip3 no ambiente de desenvolvimento
 * O banco de dados SQLite é necessário para a utilizaçãodo framework
