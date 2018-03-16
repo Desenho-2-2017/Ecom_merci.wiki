@@ -6,4 +6,4 @@
 Projeto do curso de Desenho de Software da Universidade de Brasília.
 
 [Equipe de Projeto](https://github.com/Desenho-2-2017/Ecom_merci/wiki/Equipe)
-[kkkk](https://github.com/fga-gpp-mds/AGR-APP-react-native/blob/5_guia_de_contribuicao/CONTRIBUTING.md#merges-para-development)
+[kkkk lol](https://github.com/fga-gpp-mds/AGR-APP-react-native/blob/5_guia_de_contribuicao/CONTRIBUTING.md#merges-para-development)
